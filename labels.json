@@ -1,0 +1,2809 @@
+[
+{
+"id": "W001",
+"bn": "বাবা/আব্বা",
+"roman": "Baba/Abba",
+"en": "Father",
+"topic": "family"
+},
+{
+"id": "W002",
+"bn": "আত্মীয়",
+"roman": "Attio",
+"en": "Relatives",
+"topic": "family"
+},
+{
+"id": "W003",
+"bn": "ভাই",
+"roman": "Bhai",
+"en": "Brother",
+"topic": "family"
+},
+{
+"id": "W004",
+"bn": "বোন",
+"roman": "Bon",
+"en": "Sister",
+"topic": "family"
+},
+{
+"id": "W005",
+"bn": "বৌ",
+"roman": "Bou",
+"en": "Wife",
+"topic": "family"
+},
+{
+"id": "W006",
+"bn": "চাচা",
+"roman": "Chacha",
+"en": "Paternal uncle",
+"topic": "family"
+},
+{
+"id": "W007",
+"bn": "চাচী",
+"roman": "Chachi",
+"en": "Paternal uncle's wife",
+"topic": "family"
+},
+{
+"id": "W008",
+"bn": "দাদা/নানা",
+"roman": "Dada/Nana",
+"en": "Grandfather",
+"topic": "family"
+},
+{
+"id": "W009",
+"bn": "দাদী/নানী",
+"roman": "Dadi/Nani",
+"en": "Grandmother",
+"topic": "family"
+},
+{
+"id": "W010",
+"bn": "দায়িত্ব",
+"roman": "Daeitto",
+"en": "Responsibility",
+"topic": "family"
+},
+{
+"id": "W011",
+"bn": "দেবর",
+"roman": "Debor",
+"en": "Husband's younger brother",
+"topic": "family"
+},
+{
+"id": "W012",
+"bn": "দুলাভাই",
+"roman": "Dulavai",
+"en": "Sister's husband",
+"topic": "family"
+},
+{
+"id": "W013",
+"bn": "স্ত্রী",
+"roman": "Estree",
+"en": "Wife",
+"topic": "family"
+},
+{
+"id": "W014",
+"bn": "ফুফা",
+"roman": "Fufa",
+"en": "Paternal aunt's husband",
+"topic": "family"
+},
+{
+"id": "W015",
+"bn": "ফুফু",
+"roman": "Fufu",
+"en": "Paternal aunt",
+"topic": "family"
+},
+{
+"id": "W016",
+"bn": "জামাই",
+"roman": "Jamai",
+"en": "Husband",
+"topic": "family"
+},
+{
+"id": "W017",
+"bn": "খালা",
+"roman": "Khala",
+"en": "Maternal aunt",
+"topic": "family"
+},
+{
+"id": "W018",
+"bn": "খালু",
+"roman": "Khalu",
+"en": "Maternal aunt's husband",
+"topic": "family"
+},
+{
+"id": "W019",
+"bn": "কন্যা",
+"roman": "Konna",
+"en": "Daughter",
+"topic": "family"
+},
+{
+"id": "W020",
+"bn": "মা",
+"roman": "Maa",
+"en": "Mother",
+"topic": "family"
+},
+{
+"id": "W021",
+"bn": "মামা",
+"roman": "Mama",
+"en": "Maternal uncle",
+"topic": "family"
+},
+{
+"id": "W022",
+"bn": "মামী",
+"roman": "Mami",
+"en": "Maternal uncle's wife",
+"topic": "family"
+},
+{
+"id": "W023",
+"bn": "ননদ",
+"roman": "Nonod",
+"en": "Husband's sister",
+"topic": "family"
+},
+{
+"id": "W024",
+"bn": "পরিবার",
+"roman": "Poribar",
+"en": "Family",
+"topic": "family"
+},
+{
+"id": "W025",
+"bn": "পুত্র",
+"roman": "Putro",
+"en": "Son",
+"topic": "family"
+},
+{
+"id": "W026",
+"bn": "শাশুড়ি",
+"roman": "Shashuri",
+"en": "Mother-in-law",
+"topic": "family"
+},
+{
+"id": "W027",
+"bn": "শ্বশুর",
+"roman": "Shoshur",
+"en": "Father-in-law",
+"topic": "family"
+},
+{
+"id": "W028",
+"bn": "সতীন",
+"roman": "Sotin",
+"en": "Co-wife",
+"topic": "family"
+},
+{
+"id": "W029",
+"bn": "ভাবী",
+"roman": "Vabi",
+"en": "Brother's wife",
+"topic": "family"
+},
+{
+"id": "W030",
+"bn": "ভাগ্নে",
+"roman": "Vagne",
+"en": "Nephew (sister's son)",
+"topic": "family"
+},
+{
+"id": "W031",
+"bn": "ভাগ্নি",
+"roman": "Vagni",
+"en": "Niece (sister's daughter)",
+"topic": "family"
+},
+{
+"id": "W032",
+"bn": "ভায়রা",
+"roman": "Vaira",
+"en": "Wife's sister's husband",
+"topic": "family"
+},
+{
+"id": "W033",
+"bn": "ভালো",
+"roman": "Valo",
+"en": "Good",
+"topic": "family"
+},
+{
+"id": "W034",
+"bn": "ভাস্তে",
+"roman": "Vaste",
+"en": "Nephew (brother's son)",
+"topic": "family"
+},
+{
+"id": "W035",
+"bn": "ভাস্তি",
+"roman": "Vasti",
+"en": "Niece (brother's daughter)",
+"topic": "family"
+},
+{
+"id": "W036",
+"bn": "ভাসুর",
+"roman": "Vasur",
+"en": "Husband's elder brother",
+"topic": "family"
+},
+{
+"id": "W037",
+"bn": "আম",
+"roman": "Aam",
+"en": "Mango",
+"topic": "food"
+},
+{
+"id": "W038",
+"bn": "আলু",
+"roman": "Alu",
+"en": "Potato",
+"topic": "food"
+},
+{
+"id": "W039",
+"bn": "আনারস",
+"roman": "Anaros",
+"en": "Pineapple",
+"topic": "food"
+},
+{
+"id": "W040",
+"bn": "আঙ্গুর",
+"roman": "Angur",
+"en": "Grape",
+"topic": "food"
+},
+{
+"id": "W041",
+"bn": "আপেল",
+"roman": "Aaple",
+"en": "Apple",
+"topic": "food"
+},
+{
+"id": "W042",
+"bn": "বিস্কুট",
+"roman": "Biscuts",
+"en": "Biscuit",
+"topic": "food"
+},
+{
+"id": "W043",
+"bn": "বরই",
+"roman": "Boroi",
+"en": "Jujube",
+"topic": "food"
+},
+{
+"id": "W044",
+"bn": "কেক",
+"roman": "Cake",
+"en": "Cake",
+"topic": "food"
+},
+{
+"id": "W045",
+"bn": "চা",
+"roman": "Cha",
+"en": "Tea",
+"topic": "food"
+},
+{
+"id": "W046",
+"bn": "চাল",
+"roman": "Chal",
+"en": "Rice (uncooked)",
+"topic": "food"
+},
+{
+"id": "W047",
+"bn": "চিনি",
+"roman": "Chini",
+"en": "Sugar",
+"topic": "food"
+},
+{
+"id": "W048",
+"bn": "চিপস",
+"roman": "Chips",
+"en": "Chips",
+"topic": "food"
+},
+{
+"id": "W049",
+"bn": "চকলেট",
+"roman": "Choclate",
+"en": "Chocolate",
+"topic": "food"
+},
+{
+"id": "W050",
+"bn": "ডাল",
+"roman": "Dal",
+"en": "Lentils",
+"topic": "food"
+},
+{
+"id": "W051",
+"bn": "ডিম",
+"roman": "Dim",
+"en": "Egg",
+"topic": "food"
+},
+{
+"id": "W052",
+"bn": "দুধ",
+"roman": "Dudh",
+"en": "Milk",
+"topic": "food"
+},
+{
+"id": "W053",
+"bn": "ফিডার",
+"roman": "Fidar",
+"en": "Feeding bottle",
+"topic": "food"
+},
+{
+"id": "W054",
+"bn": "ফল",
+"roman": "Fol",
+"en": "Fruit",
+"topic": "food"
+},
+{
+"id": "W055",
+"bn": "ফলের রস",
+"roman": "Foler Ros",
+"en": "Juice",
+"topic": "food"
+},
+{
+"id": "W056",
+"bn": "গাজর",
+"roman": "Gajor",
+"en": "Carrot",
+"topic": "food"
+},
+{
+"id": "W057",
+"bn": "গুড়",
+"roman": "Gur",
+"en": "Jaggery",
+"topic": "food"
+},
+{
+"id": "W058",
+"bn": "আইস ক্রিম",
+"roman": "Ice Cream",
+"en": "Ice cream",
+"topic": "food"
+},
+{
+"id": "W059",
+"bn": "ঝাল",
+"roman": "Jhal",
+"en": "Spicy",
+"topic": "food"
+},
+{
+"id": "W060",
+"bn": "কালোজাম",
+"roman": "Kalojam",
+"en": "Kalojam (sweet)",
+"topic": "food"
+},
+{
+"id": "W061",
+"bn": "খাবার",
+"roman": "Khabar",
+"en": "Food",
+"topic": "food"
+},
+{
+"id": "W062",
+"bn": "খেজুর",
+"roman": "Khejur",
+"en": "Date",
+"topic": "food"
+},
+{
+"id": "W063",
+"bn": "কলা",
+"roman": "Kola",
+"en": "Banana",
+"topic": "food"
+},
+{
+"id": "W064",
+"bn": "কমলা",
+"roman": "Komla",
+"en": "Orange",
+"topic": "food"
+},
+{
+"id": "W065",
+"bn": "লেবু",
+"roman": "Lebu",
+"en": "Lemon",
+"topic": "food"
+},
+{
+"id": "W066",
+"bn": "লিচু",
+"roman": "Lichu",
+"en": "Lychee",
+"topic": "food"
+},
+{
+"id": "W067",
+"bn": "লবণ",
+"roman": "Lobon",
+"en": "Salt",
+"topic": "food"
+},
+{
+"id": "W068",
+"bn": "মাছ",
+"roman": "Mach",
+"en": "Fish",
+"topic": "food"
+},
+{
+"id": "W069",
+"bn": "মাংস",
+"roman": "Mangso",
+"en": "Meat",
+"topic": "food"
+},
+{
+"id": "W070",
+"bn": "মিষ্টি",
+"roman": "Misti",
+"en": "Sweet",
+"topic": "food"
+},
+{
+"id": "W071",
+"bn": "মরিচ",
+"roman": "Morich",
+"en": "Chilli",
+"topic": "food"
+},
+{
+"id": "W072",
+"bn": "পান",
+"roman": "Paan",
+"en": "Betel leaf",
+"topic": "food"
+},
+{
+"id": "W073",
+"bn": "পেয়ারা",
+"roman": "Peyara",
+"en": "Guava",
+"topic": "food"
+},
+{
+"id": "W074",
+"bn": "পোলাও",
+"roman": "Polao",
+"en": "Pilaf",
+"topic": "food"
+},
+{
+"id": "W075",
+"bn": "রুটি",
+"roman": "Ruti",
+"en": "Flatbread",
+"topic": "food"
+},
+{
+"id": "W076",
+"bn": "সবজি",
+"roman": "Sobji",
+"en": "Vegetable",
+"topic": "food"
+},
+{
+"id": "W077",
+"bn": "সুপারি",
+"roman": "Supari",
+"en": "Betel nut",
+"topic": "food"
+},
+{
+"id": "W078",
+"bn": "তাল",
+"roman": "Tal",
+"en": "Palmyra fruit",
+"topic": "food"
+},
+{
+"id": "W079",
+"bn": "তেঁতুল",
+"roman": "Tetul",
+"en": "Tamarind",
+"topic": "food"
+},
+{
+"id": "W080",
+"bn": "তরমুজ",
+"roman": "Tormuj",
+"en": "Watermelon",
+"topic": "food"
+},
+{
+"id": "W081",
+"bn": "ভাত",
+"roman": "Vaat",
+"en": "Cooked rice",
+"topic": "food"
+},
+{
+"id": "W082",
+"bn": "আলতা",
+"roman": "Alta",
+"en": "Alta (red foot dye)",
+"topic": "people"
+},
+{
+"id": "W083",
+"bn": "আংটি",
+"roman": "Angti",
+"en": "Ring",
+"topic": "people"
+},
+{
+"id": "W084",
+"bn": "আতর",
+"roman": "Attor",
+"en": "Attar (perfume oil)",
+"topic": "people"
+},
+{
+"id": "W085",
+"bn": "বাড়িওয়ালা",
+"roman": "Bariwala",
+"en": "Landlord",
+"topic": "people"
+},
+{
+"id": "W086",
+"bn": "বেল্ট",
+"roman": "Belt",
+"en": "Belt",
+"topic": "people"
+},
+{
+"id": "W087",
+"bn": "রক্তপাত",
+"roman": "Rogtopat",
+"en": "Bleeding",
+"topic": "people"
+},
+{
+"id": "W088",
+"bn": "ব্লাউজ",
+"roman": "Bluose",
+"en": "Blouse",
+"topic": "people"
+},
+{
+"id": "W089",
+"bn": "বন্ধু",
+"roman": "Bondhu",
+"en": "Friend",
+"topic": "people"
+},
+{
+"id": "W090",
+"bn": "বোরখা",
+"roman": "Borkha",
+"en": "Burqa",
+"topic": "people"
+},
+{
+"id": "W091",
+"bn": "বোতাম",
+"roman": "Bottam",
+"en": "Button",
+"topic": "people"
+},
+{
+"id": "W092",
+"bn": "টুপি",
+"roman": "Tupi",
+"en": "Cap",
+"topic": "people"
+},
+{
+"id": "W093",
+"bn": "চাদর",
+"roman": "Chadar",
+"en": "Shawl",
+"topic": "people"
+},
+{
+"id": "W094",
+"bn": "চিরুনি",
+"roman": "Chiruni",
+"en": "Comb",
+"topic": "people"
+},
+{
+"id": "W095",
+"bn": "চশমা",
+"roman": "Chosma",
+"en": "Spectacles",
+"topic": "people"
+},
+{
+"id": "W096",
+"bn": "চুড়ি",
+"roman": "Churi",
+"en": "Bangle",
+"topic": "people"
+},
+{
+"id": "W097",
+"bn": "ক্লিপ",
+"roman": "Clip",
+"en": "Clip",
+"topic": "people"
+},
+{
+"id": "W098",
+"bn": "ক্রিম",
+"roman": "Cream",
+"en": "Cream",
+"topic": "people"
+},
+{
+"id": "W099",
+"bn": "তথ্য",
+"roman": "Tattha",
+"en": "Data",
+"topic": "people"
+},
+{
+"id": "W100",
+"bn": "দেনাদার",
+"roman": "Denadar",
+"en": "Debtor",
+"topic": "people"
+},
+{
+"id": "W101",
+"bn": "দত্তক",
+"roman": "Dottok",
+"en": "Adopted child",
+"topic": "people"
+},
+{
+"id": "W102",
+"bn": "ফিতা",
+"roman": "Fita",
+"en": "Ribbon",
+"topic": "people"
+},
+{
+"id": "W103",
+"bn": "ফতুয়া",
+"roman": "Fotua",
+"en": "Fotua (men's tunic)",
+"topic": "people"
+},
+{
+"id": "W104",
+"bn": "গেঞ্জি",
+"roman": "Genji",
+"en": "Vest / T-shirt",
+"topic": "people"
+},
+{
+"id": "W105",
+"bn": "ঘড়ি",
+"roman": "Ghori",
+"en": "Watch",
+"topic": "people"
+},
+{
+"id": "W106",
+"bn": "গ্লাভস",
+"roman": "Gloves",
+"en": "Gloves",
+"topic": "people"
+},
+{
+"id": "W107",
+"bn": "গলার হার",
+"roman": "Golar Har",
+"en": "Necklace",
+"topic": "people"
+},
+{
+"id": "W108",
+"bn": "গ্রহীতা",
+"roman": "Grohita",
+"en": "Recipient",
+"topic": "people"
+},
+{
+"id": "W109",
+"bn": "গুরু",
+"roman": "Guru",
+"en": "Teacher / guru",
+"topic": "people"
+},
+{
+"id": "W110",
+"bn": "হাফপ্যান্ট",
+"roman": "Halfpant",
+"en": "Shorts",
+"topic": "people"
+},
+{
+"id": "W111",
+"bn": "জমজ",
+"roman": "Jomoj",
+"en": "Twins",
+"topic": "people"
+},
+{
+"id": "W112",
+"bn": "জুতা",
+"roman": "Juta",
+"en": "Shoe",
+"topic": "people"
+},
+{
+"id": "W113",
+"bn": "কাজল",
+"roman": "Kajol",
+"en": "Kohl",
+"topic": "people"
+},
+{
+"id": "W114",
+"bn": "কানের দুল",
+"roman": "Kaner Dul",
+"en": "Earring",
+"topic": "people"
+},
+{
+"id": "W115",
+"bn": "লিপস্টিক",
+"roman": "Lipistik",
+"en": "Lipstick",
+"topic": "people"
+},
+{
+"id": "W116",
+"bn": "লুঙ্গি",
+"roman": "Lungi",
+"en": "Lungi",
+"topic": "people"
+},
+{
+"id": "W117",
+"bn": "মেকআপ",
+"roman": "Makeup",
+"en": "Makeup",
+"topic": "people"
+},
+{
+"id": "W118",
+"bn": "মালিক",
+"roman": "Malik",
+"en": "Owner",
+"topic": "people"
+},
+{
+"id": "W119",
+"bn": "মেহেদী",
+"roman": "Mehedi",
+"en": "Henna",
+"topic": "people"
+},
+{
+"id": "W120",
+"bn": "মেহমান",
+"roman": "Mehman",
+"en": "Guest",
+"topic": "people"
+},
+{
+"id": "W121",
+"bn": "মোজা",
+"roman": "Moja",
+"en": "Socks",
+"topic": "people"
+},
+{
+"id": "W122",
+"bn": "নেইলপলিশ",
+"roman": "Nailpolish",
+"en": "Nail polish",
+"topic": "people"
+},
+{
+"id": "W123",
+"bn": "ওড়না",
+"roman": "Orna",
+"en": "Orna (scarf)",
+"topic": "people"
+},
+{
+"id": "W124",
+"bn": "অভিভাবক",
+"roman": "Ovivabok",
+"en": "Guardian",
+"topic": "people"
+},
+{
+"id": "W125",
+"bn": "পায়জামা",
+"roman": "Paijama",
+"en": "Pyjama trousers",
+"topic": "people"
+},
+{
+"id": "W126",
+"bn": "পাঞ্জাবি",
+"roman": "Panjabi",
+"en": "Panjabi (long tunic)",
+"topic": "people"
+},
+{
+"id": "W127",
+"bn": "প্যান্ট",
+"roman": "Pant",
+"en": "Trousers",
+"topic": "people"
+},
+{
+"id": "W128",
+"bn": "পাওনাদার",
+"roman": "Pawnadar",
+"en": "Creditor",
+"topic": "people"
+},
+{
+"id": "W129",
+"bn": "পেটিকোট",
+"roman": "Peticoat",
+"en": "Petticoat",
+"topic": "people"
+},
+{
+"id": "W130",
+"bn": "পারফিউম",
+"roman": "Perfume",
+"en": "Perfume",
+"topic": "people"
+},
+{
+"id": "W131",
+"bn": "পকেট",
+"roman": "Pocket",
+"en": "Pocket",
+"topic": "people"
+},
+{
+"id": "W132",
+"bn": "পাউডার",
+"roman": "Powder",
+"en": "Powder",
+"topic": "people"
+},
+{
+"id": "W133",
+"bn": "প্রেমিক",
+"roman": "Premik",
+"en": "Lover (man)",
+"topic": "people"
+},
+{
+"id": "W134",
+"bn": "প্রেমিকা",
+"roman": "Premika",
+"en": "Lover (woman)",
+"topic": "people"
+},
+{
+"id": "W135",
+"bn": "প্রতিবেশী",
+"roman": "Protibeshi",
+"en": "Neighbour",
+"topic": "people"
+},
+{
+"id": "W136",
+"bn": "রূপা",
+"roman": "Rupa",
+"en": "Silver",
+"topic": "people"
+},
+{
+"id": "W137",
+"bn": "স্যান্ডেল",
+"roman": "Sandel",
+"en": "Sandal",
+"topic": "people"
+},
+{
+"id": "W138",
+"bn": "শ্যাম্পু",
+"roman": "Shampoo",
+"en": "Shampoo",
+"topic": "people"
+},
+{
+"id": "W139",
+"bn": "শাড়ি",
+"roman": "Shari",
+"en": "Sari",
+"topic": "people"
+},
+{
+"id": "W140",
+"bn": "শেভ",
+"roman": "Shave",
+"en": "Shave",
+"topic": "people"
+},
+{
+"id": "W141",
+"bn": "শার্ট",
+"roman": "Shirt",
+"en": "Shirt",
+"topic": "people"
+},
+{
+"id": "W142",
+"bn": "শেরওয়ানি",
+"roman": "Sherwani",
+"en": "Sherwani",
+"topic": "people"
+},
+{
+"id": "W143",
+"bn": "শিষ্য",
+"roman": "Shissho",
+"en": "Disciple",
+"topic": "people"
+},
+{
+"id": "W144",
+"bn": "শুভাকাঙ্ক্ষী",
+"roman": "Shuvakankhi",
+"en": "Well-wisher",
+"topic": "people"
+},
+{
+"id": "W145",
+"bn": "সহকর্মী",
+"roman": "Sohokormi",
+"en": "Colleague",
+"topic": "people"
+},
+{
+"id": "W146",
+"bn": "সহপাঠী",
+"roman": "Sohopathi",
+"en": "Classmate",
+"topic": "people"
+},
+{
+"id": "W147",
+"bn": "সমবয়সী",
+"roman": "Somoboyoshi",
+"en": "Of the same age",
+"topic": "people"
+},
+{
+"id": "W148",
+"bn": "সম্পর্ক",
+"roman": "Somporko",
+"en": "Relation",
+"topic": "people"
+},
+{
+"id": "W149",
+"bn": "সোনা",
+"roman": "Sona",
+"en": "Gold",
+"topic": "people"
+},
+{
+"id": "W150",
+"bn": "শত্রু",
+"roman": "Sotru",
+"en": "Enemy",
+"topic": "people"
+},
+{
+"id": "W151",
+"bn": "সোয়েটার",
+"roman": "Soyetar",
+"en": "Sweater",
+"topic": "people"
+},
+{
+"id": "W152",
+"bn": "টাই",
+"roman": "Tie",
+"en": "Tie",
+"topic": "people"
+},
+{
+"id": "W153",
+"bn": "টিপ",
+"roman": "Tip",
+"en": "Bindi (tip)",
+"topic": "people"
+},
+{
+"id": "W154",
+"bn": "ভাড়াটে",
+"roman": "Varate",
+"en": "Tenant",
+"topic": "people"
+},
+{
+"id": "W155",
+"bn": "আঁচল",
+"roman": "Achol",
+"en": "Achol (end of a sari)",
+"topic": "items"
+},
+{
+"id": "W156",
+"bn": "আলনা",
+"roman": "Alna",
+"en": "Clothes rack",
+"topic": "items"
+},
+{
+"id": "W157",
+"bn": "আলো",
+"roman": "Alo",
+"en": "Light",
+"topic": "items"
+},
+{
+"id": "W158",
+"bn": "ব্যাগ",
+"roman": "Bag",
+"en": "Bag",
+"topic": "items"
+},
+{
+"id": "W159",
+"bn": "বালিশ",
+"roman": "Balish",
+"en": "Pillow",
+"topic": "items"
+},
+{
+"id": "W160",
+"bn": "বাঁশি",
+"roman": "Bashi",
+"en": "Flute",
+"topic": "items"
+},
+{
+"id": "W161",
+"bn": "বাথরুম",
+"roman": "Bathroom",
+"en": "Bathroom",
+"topic": "items"
+},
+{
+"id": "W162",
+"bn": "বাটি",
+"roman": "Bati",
+"en": "Bowl",
+"topic": "items"
+},
+{
+"id": "W163",
+"bn": "বিছা",
+"roman": "Bicha",
+"en": "Bicha (waist ornament)",
+"topic": "items"
+},
+{
+"id": "W164",
+"bn": "বিছানা",
+"roman": "Bichana",
+"en": "Bed",
+"topic": "items"
+},
+{
+"id": "W165",
+"bn": "বক্স",
+"roman": "Box",
+"en": "Box",
+"topic": "items"
+},
+{
+"id": "W166",
+"bn": "ব্রেসলেট",
+"roman": "Bracelet",
+"en": "Bracelet",
+"topic": "items"
+},
+{
+"id": "W167",
+"bn": "বাল্ব",
+"roman": "Bulb",
+"en": "Light bulb",
+"topic": "items"
+},
+{
+"id": "W168",
+"bn": "চেয়ার",
+"roman": "Chair",
+"en": "Chair",
+"topic": "items"
+},
+{
+"id": "W169",
+"bn": "চামচ",
+"roman": "Chamoch",
+"en": "Spoon",
+"topic": "items"
+},
+{
+"id": "W170",
+"bn": "ছাতা",
+"roman": "Chata",
+"en": "Umbrella",
+"topic": "items"
+},
+{
+"id": "W171",
+"bn": "চুলের ব্যান্ড",
+"roman": "Chuler Band",
+"en": "Hair band",
+"topic": "items"
+},
+{
+"id": "W172",
+"bn": "কোট",
+"roman": "Coat",
+"en": "Coat",
+"topic": "items"
+},
+{
+"id": "W173",
+"bn": "কাপ",
+"roman": "Cup",
+"en": "Cup",
+"topic": "items"
+},
+{
+"id": "W174",
+"bn": "ধুতি",
+"roman": "Dhuti",
+"en": "Dhoti",
+"topic": "items"
+},
+{
+"id": "W175",
+"bn": "দরজা",
+"roman": "Doroja",
+"en": "Door",
+"topic": "items"
+},
+{
+"id": "W176",
+"bn": "ফ্যান",
+"roman": "Fan",
+"en": "Fan",
+"topic": "items"
+},
+{
+"id": "W177",
+"bn": "হুক",
+"roman": "Huke",
+"en": "Hook",
+"topic": "items"
+},
+{
+"id": "W178",
+"bn": "জ্যাকেট",
+"roman": "Jacket",
+"en": "Jacket",
+"topic": "items"
+},
+{
+"id": "W179",
+"bn": "জানালা",
+"roman": "Janala",
+"en": "Window",
+"topic": "items"
+},
+{
+"id": "W180",
+"bn": "জাঙ্গিয়া",
+"roman": "Janggia",
+"en": "Men's underwear",
+"topic": "items"
+},
+{
+"id": "W181",
+"bn": "জিন্স",
+"roman": "Jeans",
+"en": "Jeans",
+"topic": "items"
+},
+{
+"id": "W182",
+"bn": "জার্সি",
+"roman": "Jersey",
+"en": "Jersey",
+"topic": "items"
+},
+{
+"id": "W183",
+"bn": "ঝুড়ি",
+"roman": "Jhuri",
+"en": "Basket",
+"topic": "items"
+},
+{
+"id": "W184",
+"bn": "কাঁচি",
+"roman": "Kachi",
+"en": "Scissors",
+"topic": "items"
+},
+{
+"id": "W185",
+"bn": "কামিজ",
+"roman": "Kamiz",
+"en": "Kameez",
+"topic": "items"
+},
+{
+"id": "W186",
+"bn": "কাঁটাচামচ",
+"roman": "Katachamoch",
+"en": "Fork",
+"topic": "items"
+},
+{
+"id": "W187",
+"bn": "খোঁপা",
+"roman": "Khopa",
+"en": "Hair bun",
+"topic": "items"
+},
+{
+"id": "W188",
+"bn": "খোঁপার কাঁটা",
+"roman": "Khopar kata",
+"en": "Hairpin",
+"topic": "items"
+},
+{
+"id": "W189",
+"bn": "খড়ম",
+"roman": "Khorom",
+"en": "Wooden sandal",
+"topic": "items"
+},
+{
+"id": "W190",
+"bn": "লকেট",
+"roman": "Locket",
+"en": "Locket",
+"topic": "items"
+},
+{
+"id": "W191",
+"bn": "মাফলার",
+"roman": "Mafler",
+"en": "Muffler",
+"topic": "items"
+},
+{
+"id": "W192",
+"bn": "মোড়া",
+"roman": "Mora",
+"en": "Stool",
+"topic": "items"
+},
+{
+"id": "W193",
+"bn": "মশারি",
+"roman": "Moshari",
+"en": "Mosquito net",
+"topic": "items"
+},
+{
+"id": "W194",
+"bn": "নাকফুল",
+"roman": "Nakful",
+"en": "Nose pin",
+"topic": "items"
+},
+{
+"id": "W195",
+"bn": "নাইটি",
+"roman": "Nighty",
+"en": "Nightie",
+"topic": "items"
+},
+{
+"id": "W196",
+"bn": "নোলক",
+"roman": "Nolok",
+"en": "Nose ring",
+"topic": "items"
+},
+{
+"id": "W197",
+"bn": "নূপুর",
+"roman": "Nupur",
+"en": "Anklet",
+"topic": "items"
+},
+{
+"id": "W198",
+"bn": "পাগড়ি",
+"roman": "Pagri",
+"en": "Turban",
+"topic": "items"
+},
+{
+"id": "W199",
+"bn": "প্লেট",
+"roman": "Plate",
+"en": "Plate",
+"topic": "items"
+},
+{
+"id": "W200",
+"bn": "রেইনকোট",
+"roman": "Raincoat",
+"en": "Raincoat",
+"topic": "items"
+},
+{
+"id": "W201",
+"bn": "সালোয়ার",
+"roman": "Saloar",
+"en": "Salwar",
+"topic": "items"
+},
+{
+"id": "W202",
+"bn": "স্কার্ফ",
+"roman": "Scarf",
+"en": "Scarf",
+"topic": "items"
+},
+{
+"id": "W203",
+"bn": "সেমিজ",
+"roman": "Semiz",
+"en": "Chemise",
+"topic": "items"
+},
+{
+"id": "W204",
+"bn": "সানগ্লাস",
+"roman": "Sunglass",
+"en": "Sunglasses",
+"topic": "items"
+},
+{
+"id": "W205",
+"bn": "সুতা",
+"roman": "Suta",
+"en": "Thread",
+"topic": "items"
+},
+{
+"id": "W206",
+"bn": "টেবিল",
+"roman": "Tabeel",
+"en": "Table",
+"topic": "items"
+},
+{
+"id": "W207",
+"bn": "টেলিফোন",
+"roman": "Telephone",
+"en": "Telephone",
+"topic": "items"
+},
+{
+"id": "W208",
+"bn": "টাইপিন",
+"roman": "Tiepin",
+"en": "Tie pin",
+"topic": "items"
+},
+{
+"id": "W209",
+"bn": "টিকলি",
+"roman": "Tikli",
+"en": "Tikli (forehead ornament)",
+"topic": "items"
+},
+{
+"id": "W210",
+"bn": "টুথব্রাশ",
+"roman": "Toothbrush",
+"en": "Toothbrush",
+"topic": "items"
+},
+{
+"id": "W211",
+"bn": "টুথপেস্ট",
+"roman": "Toothpaste",
+"en": "Toothpaste",
+"topic": "items"
+},
+{
+"id": "W212",
+"bn": "টি-শার্ট",
+"roman": "Tshirt",
+"en": "T-shirt",
+"topic": "items"
+},
+{
+"id": "W213",
+"bn": "টিউবলাইট",
+"roman": "Tubelight",
+"en": "Tube light",
+"topic": "items"
+},
+{
+"id": "W214",
+"bn": "টিভি",
+"roman": "TV",
+"en": "TV",
+"topic": "items"
+},
+{
+"id": "W215",
+"bn": "এসি",
+"roman": "AC",
+"en": "Air conditioner",
+"topic": "home"
+},
+{
+"id": "W216",
+"bn": "অ্যাপার্টমেন্ট",
+"roman": "Apartment",
+"en": "Apartment",
+"topic": "home"
+},
+{
+"id": "W217",
+"bn": "অডিও ক্যাসেট",
+"roman": "Audio Cassette",
+"en": "Audio cassette",
+"topic": "home"
+},
+{
+"id": "W218",
+"bn": "আয়না",
+"roman": "Ayna",
+"en": "Mirror",
+"topic": "home"
+},
+{
+"id": "W219",
+"bn": "বালতি",
+"roman": "Balti",
+"en": "Bucket",
+"topic": "home"
+},
+{
+"id": "W220",
+"bn": "বালু",
+"roman": "Balu",
+"en": "Sand",
+"topic": "home"
+},
+{
+"id": "W221",
+"bn": "বেড়ার ঘর",
+"roman": "Berar ghor",
+"en": "Fenced hut",
+"topic": "home"
+},
+{
+"id": "W222",
+"bn": "বেসিন",
+"roman": "Basin",
+"en": "Basin",
+"topic": "home"
+},
+{
+"id": "W223",
+"bn": "বিছানার চাদর",
+"roman": "Bichanar Chador",
+"en": "Bed sheet",
+"topic": "home"
+},
+{
+"id": "W224",
+"bn": "বদনা",
+"roman": "Bodna",
+"en": "Wash jug",
+"topic": "home"
+},
+{
+"id": "W225",
+"bn": "বুকশেলফ",
+"roman": "Bookshelf",
+"en": "Bookshelf",
+"topic": "home"
+},
+{
+"id": "W226",
+"bn": "ব্রিফকেস",
+"roman": "Briefcase",
+"en": "Briefcase",
+"topic": "home"
+},
+{
+"id": "W227",
+"bn": "কলিং বেল",
+"roman": "Calling Bell",
+"en": "Doorbell",
+"topic": "home"
+},
+{
+"id": "W228",
+"bn": "ক্যাসেট প্লেয়ার",
+"roman": "Cassette Player",
+"en": "Cassette player",
+"topic": "home"
+},
+{
+"id": "W229",
+"bn": "চাঁদ",
+"roman": "Chad",
+"en": "Moon",
+"topic": "home"
+},
+{
+"id": "W230",
+"bn": "ছাঁকুনি",
+"roman": "Sakuni",
+"en": "Strainer",
+"topic": "home"
+},
+{
+"id": "W231",
+"bn": "চুলা",
+"roman": "Chula",
+"en": "Stove",
+"topic": "home"
+},
+{
+"id": "W232",
+"bn": "দালান",
+"roman": "Dalan",
+"en": "Building",
+"topic": "home"
+},
+{
+"id": "W233",
+"bn": "দেয়াল",
+"roman": "Deyal",
+"en": "Wall",
+"topic": "home"
+},
+{
+"id": "W234",
+"bn": "ইট",
+"roman": "Eit",
+"en": "Brick",
+"topic": "home"
+},
+{
+"id": "W235",
+"bn": "এলোমেলো",
+"roman": "Elomelo",
+"en": "Messy",
+"topic": "home"
+},
+{
+"id": "W236",
+"bn": "ফ্রিজ",
+"roman": "Frige",
+"en": "Fridge",
+"topic": "home"
+},
+{
+"id": "W237",
+"bn": "ফ্রাই প্যান",
+"roman": "Fry Pan",
+"en": "Frying pan",
+"topic": "home"
+},
+{
+"id": "W238",
+"bn": "ফুলদানি",
+"roman": "Fuldani",
+"en": "Flower vase",
+"topic": "home"
+},
+{
+"id": "W239",
+"bn": "গালিচা",
+"roman": "Galicha",
+"en": "Rug",
+"topic": "home"
+},
+{
+"id": "W240",
+"bn": "গামছা",
+"roman": "Gamcha",
+"en": "Gamcha (towel)",
+"topic": "home"
+},
+{
+"id": "W241",
+"bn": "ইস্ত্রি",
+"roman": "Istiri",
+"en": "Iron",
+"topic": "home"
+},
+{
+"id": "W242",
+"bn": "ঝাড়ু",
+"roman": "Jharu",
+"en": "Broom",
+"topic": "home"
+},
+{
+"id": "W243",
+"bn": "জগ",
+"roman": "Jog",
+"en": "Jug",
+"topic": "home"
+},
+{
+"id": "W244",
+"bn": "কাঁথা",
+"roman": "Katha",
+"en": "Kantha (quilt)",
+"topic": "home"
+},
+{
+"id": "W245",
+"bn": "কেটলি",
+"roman": "Kettle",
+"en": "Kettle",
+"topic": "home"
+},
+{
+"id": "W246",
+"bn": "কক্ষ",
+"roman": "Kokkho",
+"en": "Room",
+"topic": "home"
+},
+{
+"id": "W247",
+"bn": "কুয়া",
+"roman": "Kua",
+"en": "Well",
+"topic": "home"
+},
+{
+"id": "W248",
+"bn": "কুঁড়েঘর",
+"roman": "Kure Ghor",
+"en": "Hut",
+"topic": "home"
+},
+{
+"id": "W249",
+"bn": "লেপ",
+"roman": "Lep",
+"en": "Quilt",
+"topic": "home"
+},
+{
+"id": "W250",
+"bn": "লিফট",
+"roman": "Lift",
+"en": "Lift",
+"topic": "home"
+},
+{
+"id": "W251",
+"bn": "মাটির ঘর",
+"roman": "Matir Ghor",
+"en": "Mud house",
+"topic": "home"
+},
+{
+"id": "W252",
+"bn": "মেঝে",
+"roman": "Mejhe",
+"en": "Floor",
+"topic": "home"
+},
+{
+"id": "W253",
+"bn": "মোমবাতি",
+"roman": "Mombati",
+"en": "Candle",
+"topic": "home"
+},
+{
+"id": "W254",
+"bn": "মগ",
+"roman": "Mog",
+"en": "Mug",
+"topic": "home"
+},
+{
+"id": "W255",
+"bn": "নলকূপ",
+"roman": "Nolkup",
+"en": "Tube well",
+"topic": "home"
+},
+{
+"id": "W256",
+"bn": "পানির কল",
+"roman": "Panir kol",
+"en": "Water tap",
+"topic": "home"
+},
+{
+"id": "W257",
+"bn": "পর্দা",
+"roman": "Porda",
+"en": "Curtain",
+"topic": "home"
+},
+{
+"id": "W258",
+"bn": "প্রেশার কুকার",
+"roman": "Pressure Cooker",
+"en": "Pressure cooker",
+"topic": "home"
+},
+{
+"id": "W259",
+"bn": "পুকুর",
+"roman": "Pukur",
+"en": "Pond",
+"topic": "home"
+},
+{
+"id": "W260",
+"bn": "রেডিও",
+"roman": "Radio",
+"en": "Radio",
+"topic": "home"
+},
+{
+"id": "W261",
+"bn": "রুমাল",
+"roman": "Rumal",
+"en": "Handkerchief",
+"topic": "home"
+},
+{
+"id": "W262",
+"bn": "সাবান",
+"roman": "Saban",
+"en": "Soap",
+"topic": "home"
+},
+{
+"id": "W263",
+"bn": "সাজানো",
+"roman": "Sajano",
+"en": "Arrange / decorate",
+"topic": "home"
+},
+{
+"id": "W264",
+"bn": "সিমেন্ট",
+"roman": "Cement",
+"en": "Cement",
+"topic": "home"
+},
+{
+"id": "W265",
+"bn": "সিঁড়ি",
+"roman": "Siri",
+"en": "Stairs",
+"topic": "home"
+},
+{
+"id": "W266",
+"bn": "সোফা",
+"roman": "Sofa",
+"en": "Sofa",
+"topic": "home"
+},
+{
+"id": "W267",
+"bn": "সুটকেস",
+"roman": "Suitcase",
+"en": "Suitcase",
+"topic": "home"
+},
+{
+"id": "W268",
+"bn": "সুইচ",
+"roman": "Switch",
+"en": "Switch",
+"topic": "home"
+},
+{
+"id": "W269",
+"bn": "টেবিল ল্যাম্প",
+"roman": "Table Lamp",
+"en": "Table lamp",
+"topic": "home"
+},
+{
+"id": "W270",
+"bn": "টিনের ঘর",
+"roman": "Tiner Ghor",
+"en": "Tin-roofed house",
+"topic": "home"
+},
+{
+"id": "W271",
+"bn": "টর্চ লাইট",
+"roman": "Torchlight",
+"en": "Torch",
+"topic": "home"
+},
+{
+"id": "W272",
+"bn": "উপকরণ",
+"roman": "Upokoron",
+"en": "Ingredients",
+"topic": "home"
+},
+{
+"id": "W273",
+"bn": "বারান্দা",
+"roman": "Baranda",
+"en": "Veranda",
+"topic": "home"
+},
+{
+"id": "W274",
+"bn": "ওয়াশিং মেশিন",
+"roman": "Washing Machine",
+"en": "Washing machine",
+"topic": "home"
+},
+{
+"id": "W275",
+"bn": "অ্যাশট্রে",
+"roman": "Ashtray",
+"en": "Ashtray",
+"topic": "home"
+},
+{
+"id": "W276",
+"bn": "ব্লেন্ডার",
+"roman": "Blender",
+"en": "Blender",
+"topic": "home"
+},
+{
+"id": "W277",
+"bn": "বঁটি",
+"roman": "Boti",
+"en": "Boti (curved blade)",
+"topic": "home"
+},
+{
+"id": "W278",
+"bn": "চাকু",
+"roman": "Chaku",
+"en": "Knife",
+"topic": "home"
+},
+{
+"id": "W279",
+"bn": "চিমনি",
+"roman": "Chimney",
+"en": "Chimney",
+"topic": "home"
+},
+{
+"id": "W280",
+"bn": "ছিটকানি",
+"roman": "Chitkani",
+"en": "Door bolt",
+"topic": "home"
+},
+{
+"id": "W281",
+"bn": "দা",
+"roman": "Daa",
+"en": "Machete",
+"topic": "home"
+},
+{
+"id": "W282",
+"bn": "দিয়াশলাই",
+"roman": "Diasalai",
+"en": "Matchstick",
+"topic": "home"
+},
+{
+"id": "W283",
+"bn": "ডিটারজেন্ট পাউডার",
+"roman": "Detergent Powder",
+"en": "Detergent powder",
+"topic": "home"
+},
+{
+"id": "W284",
+"bn": "দড়ি",
+"roman": "Dori",
+"en": "Rope",
+"topic": "home"
+},
+{
+"id": "W285",
+"bn": "গ্রিল",
+"roman": "Grill",
+"en": "Grill",
+"topic": "home"
+},
+{
+"id": "W286",
+"bn": "হ্যাঙ্গার",
+"roman": "Hanger",
+"en": "Hanger",
+"topic": "home"
+},
+{
+"id": "W287",
+"bn": "হারিকেন",
+"roman": "Hurricane",
+"en": "Oil lantern",
+"topic": "home"
+},
+{
+"id": "W288",
+"bn": "কম্বল",
+"roman": "Kombol",
+"en": "Blanket",
+"topic": "home"
+},
+{
+"id": "W289",
+"bn": "কমোড",
+"roman": "Komod",
+"en": "Commode",
+"topic": "home"
+},
+{
+"id": "W290",
+"bn": "করাত",
+"roman": "Korat",
+"en": "Saw",
+"topic": "home"
+},
+{
+"id": "W291",
+"bn": "মাইক্রোওয়েভ ওভেন",
+"roman": "Microwave Oven",
+"en": "Microwave oven",
+"topic": "home"
+},
+{
+"id": "W292",
+"bn": "পাপোশ",
+"roman": "Papos",
+"en": "Doormat",
+"topic": "home"
+},
+{
+"id": "W293",
+"bn": "পেরেক",
+"roman": "Perek",
+"en": "Nail",
+"topic": "home"
+},
+{
+"id": "W294",
+"bn": "রামদা",
+"roman": "Ramda",
+"en": "Ramda (long blade)",
+"topic": "home"
+},
+{
+"id": "W295",
+"bn": "স্ক্রু",
+"roman": "Screw",
+"en": "Screw",
+"topic": "home"
+},
+{
+"id": "W296",
+"bn": "ট্যাংকি",
+"roman": "Tangki",
+"en": "Tank",
+"topic": "home"
+},
+{
+"id": "W297",
+"bn": "তার",
+"roman": "Tar",
+"en": "Wire",
+"topic": "home"
+},
+{
+"id": "W298",
+"bn": "টব",
+"roman": "Tob",
+"en": "Flower pot",
+"topic": "home"
+},
+{
+"id": "W299",
+"bn": "টয়লেট টিস্যু",
+"roman": "Toilet Tissue",
+"en": "Toilet tissue",
+"topic": "home"
+},
+{
+"id": "W300",
+"bn": "উঠান",
+"roman": "Uthan",
+"en": "Courtyard",
+"topic": "home"
+},
+{
+"id": "W301",
+"bn": "আলকাতরা",
+"roman": "Alkatra",
+"en": "Coal tar",
+"topic": "tools"
+},
+{
+"id": "W302",
+"bn": "বাঁশ",
+"roman": "Bash",
+"en": "Bamboo",
+"topic": "tools"
+},
+{
+"id": "W303",
+"bn": "বেলুনি",
+"roman": "Beluni",
+"en": "Rolling pin",
+"topic": "tools"
+},
+{
+"id": "W304",
+"bn": "বোতল",
+"roman": "Bottle",
+"en": "Bottle",
+"topic": "tools"
+},
+{
+"id": "W305",
+"bn": "বয়াম",
+"roman": "Boyam",
+"en": "Jar",
+"topic": "tools"
+},
+{
+"id": "W306",
+"bn": "ছাউনী",
+"roman": "Chauni",
+"en": "Shed",
+"topic": "tools"
+},
+{
+"id": "W307",
+"bn": "ছড়ি",
+"roman": "Chori",
+"en": "Walking stick",
+"topic": "tools"
+},
+{
+"id": "W308",
+"bn": "চুন",
+"roman": "Chun",
+"en": "Lime (slaked)",
+"topic": "tools"
+},
+{
+"id": "W309",
+"bn": "ঢাকনা",
+"roman": "Dhakna",
+"en": "Lid",
+"topic": "tools"
+},
+{
+"id": "W310",
+"bn": "দোলনা",
+"roman": "Dolna",
+"en": "Cradle",
+"topic": "tools"
+},
+{
+"id": "W311",
+"bn": "ঢোল",
+"roman": "Dhol",
+"en": "Drum",
+"topic": "tools"
+},
+{
+"id": "W312",
+"bn": "ড্রয়ার",
+"roman": "Drawer",
+"en": "Drawer",
+"topic": "tools"
+},
+{
+"id": "W313",
+"bn": "ফাইল",
+"roman": "File",
+"en": "File",
+"topic": "tools"
+},
+{
+"id": "W314",
+"bn": "ফ্লাস্ক",
+"roman": "Flask",
+"en": "Flask",
+"topic": "tools"
+},
+{
+"id": "W315",
+"bn": "ফোম",
+"roman": "Foam",
+"en": "Foam",
+"topic": "tools"
+},
+{
+"id": "W316",
+"bn": "ফোল্ডার",
+"roman": "Folder",
+"en": "Folder",
+"topic": "tools"
+},
+{
+"id": "W317",
+"bn": "গামলা",
+"roman": "Gamla",
+"en": "Big bowl",
+"topic": "tools"
+},
+{
+"id": "W318",
+"bn": "ঘরের খুঁটি",
+"roman": "Ghorer Khuti",
+"en": "Pillar",
+"topic": "tools"
+},
+{
+"id": "W319",
+"bn": "গদি",
+"roman": "Godi",
+"en": "Cushioned seat",
+"topic": "tools"
+},
+{
+"id": "W320",
+"bn": "গোয়াল ঘর",
+"roman": "Gooal Ghor",
+"en": "Cowshed",
+"topic": "tools"
+},
+{
+"id": "W321",
+"bn": "হামান দিস্তা",
+"roman": "Haman Dista",
+"en": "Mortar and pestle",
+"topic": "tools"
+},
+{
+"id": "W322",
+"bn": "হাঁড়ি",
+"roman": "Hari",
+"en": "Cooking pot",
+"topic": "tools"
+},
+{
+"id": "W323",
+"bn": "হাতুড়ি",
+"roman": "Haturi",
+"en": "Hammer",
+"topic": "tools"
+},
+{
+"id": "W324",
+"bn": "ঝুল ঝাড়ু",
+"roman": "Jhul Jharu",
+"en": "Cobweb broom",
+"topic": "tools"
+},
+{
+"id": "W325",
+"bn": "জুতার তাক",
+"roman": "Jutar Tak",
+"en": "Shoe rack",
+"topic": "tools"
+},
+{
+"id": "W326",
+"bn": "কাস্তে",
+"roman": "Kaste",
+"en": "Sickle",
+"topic": "tools"
+},
+{
+"id": "W327",
+"bn": "খড়",
+"roman": "Khor",
+"en": "Straw",
+"topic": "tools"
+},
+{
+"id": "W328",
+"bn": "খুন্তি",
+"roman": "Khunti",
+"en": "Spatula",
+"topic": "tools"
+},
+{
+"id": "W329",
+"bn": "কোকিল",
+"roman": "Kokil",
+"en": "Koel (cuckoo)",
+"topic": "tools"
+},
+{
+"id": "W330",
+"bn": "কুশন",
+"roman": "Kushon",
+"en": "Cushion",
+"topic": "tools"
+},
+{
+"id": "W331",
+"bn": "লাইটার",
+"roman": "Lighter",
+"en": "Lighter",
+"topic": "tools"
+},
+{
+"id": "W332",
+"bn": "মাদুর",
+"roman": "Madur",
+"en": "Mat",
+"topic": "tools"
+},
+{
+"id": "W333",
+"bn": "মই",
+"roman": "Moi",
+"en": "Ladder",
+"topic": "tools"
+},
+{
+"id": "W334",
+"bn": "নিড়ানি",
+"roman": "Nirani",
+"en": "Weeder",
+"topic": "tools"
+},
+{
+"id": "W335",
+"bn": "পাখা",
+"roman": "Pakha",
+"en": "Hand fan",
+"topic": "tools"
+},
+{
+"id": "W336",
+"bn": "পান",
+"roman": "Paan",
+"en": "Pan",
+"topic": "tools"
+},
+{
+"id": "W337",
+"bn": "পাঞ্চিং মেশিন",
+"roman": "Punching Machine",
+"en": "Hole punch",
+"topic": "tools"
+},
+{
+"id": "W338",
+"bn": "পিন",
+"roman": "Pin",
+"en": "Pin",
+"topic": "tools"
+},
+{
+"id": "W339",
+"bn": "প্লাস্টিক",
+"roman": "Plastic",
+"en": "Plastic",
+"topic": "tools"
+},
+{
+"id": "W340",
+"bn": "প্লাগ",
+"roman": "Plug",
+"en": "Plug",
+"topic": "tools"
+},
+{
+"id": "W341",
+"bn": "প্রাসাদ",
+"roman": "Prasad",
+"en": "Palace",
+"topic": "tools"
+},
+{
+"id": "W342",
+"bn": "প্রদীপ",
+"roman": "Prodip",
+"en": "Oil lamp",
+"topic": "tools"
+},
+{
+"id": "W343",
+"bn": "সেচ",
+"roman": "Sech",
+"en": "Irrigation",
+"topic": "tools"
+},
+{
+"id": "W344",
+"bn": "সেলাই মেশিন",
+"roman": "Shelai Machine",
+"en": "Sewing machine",
+"topic": "tools"
+},
+{
+"id": "W345",
+"bn": "শাওয়ার",
+"roman": "Shawer",
+"en": "Shower",
+"topic": "tools"
+},
+{
+"id": "W346",
+"bn": "স্ট্যাপলার",
+"roman": "Staplar",
+"en": "Stapler",
+"topic": "tools"
+},
+{
+"id": "W347",
+"bn": "সুঁই",
+"roman": "Sui",
+"en": "Needle",
+"topic": "tools"
+},
+{
+"id": "W348",
+"bn": "তাঁবু",
+"roman": "Tabu",
+"en": "Tent",
+"topic": "tools"
+},
+{
+"id": "W349",
+"bn": "তাক",
+"roman": "Tak",
+"en": "Rack",
+"topic": "tools"
+},
+{
+"id": "W350",
+"bn": "টিফিন ক্যারিয়ার",
+"roman": "Tiffin Carrier",
+"en": "Tiffin carrier",
+"topic": "tools"
+},
+{
+"id": "W351",
+"bn": "এইডস",
+"roman": "AIDS",
+"en": "AIDS",
+"topic": "health"
+},
+{
+"id": "W352",
+"bn": "বাত",
+"roman": "Baat",
+"en": "Arthritis",
+"topic": "health"
+},
+{
+"id": "W353",
+"bn": "ব্যান্ডেজ",
+"roman": "Baandej",
+"en": "Bandage",
+"topic": "health"
+},
+{
+"id": "W354",
+"bn": "ক্যাপসুল",
+"roman": "Capsule",
+"en": "Capsule",
+"topic": "health"
+},
+{
+"id": "W355",
+"bn": "চিকিৎসা",
+"roman": "Chikissha",
+"en": "Treatment",
+"topic": "health"
+},
+{
+"id": "W356",
+"bn": "চোখ ওঠা",
+"roman": "Chokh Utha",
+"en": "Conjunctivitis",
+"topic": "health"
+},
+{
+"id": "W357",
+"bn": "ডেঙ্গু",
+"roman": "Dengue",
+"en": "Dengue",
+"topic": "health"
+},
+{
+"id": "W358",
+"bn": "ডাক্তার",
+"roman": "Doctor",
+"en": "Doctor",
+"topic": "health"
+},
+{
+"id": "W359",
+"bn": "দংশন",
+"roman": "Dongson",
+"en": "Bite",
+"topic": "health"
+},
+{
+"id": "W360",
+"bn": "দুর্বল",
+"roman": "Durbol",
+"en": "Weak",
+"topic": "health"
+},
+{
+"id": "W361",
+"bn": "ফোঁড়া",
+"roman": "Fora",
+"en": "Boil / abscess",
+"topic": "health"
+},
+{
+"id": "W362",
+"bn": "ঘামাচি",
+"roman": "Ghamachi",
+"en": "Heat rash",
+"topic": "health"
+},
+{
+"id": "W363",
+"bn": "গলগণ্ড",
+"roman": "Golgondo",
+"en": "Goitre",
+"topic": "health"
+},
+{
+"id": "W364",
+"bn": "হোমিওপ্যাথি",
+"roman": "Homeopathy",
+"en": "Homeopathy",
+"topic": "health"
+},
+{
+"id": "W365",
+"bn": "হাসপাতাল",
+"roman": "Hospital",
+"en": "Hospital",
+"topic": "health"
+},
+{
+"id": "W366",
+"bn": "হৃদরোগ",
+"roman": "Hridrog",
+"en": "Heart disease",
+"topic": "health"
+},
+{
+"id": "W367",
+"bn": "ইনজেকশন",
+"roman": "Injection",
+"en": "Injection",
+"topic": "health"
+},
+{
+"id": "W368",
+"bn": "জীবাণু",
+"roman": "Jibanu",
+"en": "Germ",
+"topic": "health"
+},
+{
+"id": "W369",
+"bn": "যক্ষ্মা",
+"roman": "Jokkha",
+"en": "Tuberculosis",
+"topic": "health"
+},
+{
+"id": "W370",
+"bn": "জন্ডিস",
+"roman": "Jondis",
+"en": "Jaundice",
+"topic": "health"
+},
+{
+"id": "W371",
+"bn": "জ্বর",
+"roman": "Jor",
+"en": "Fever",
+"topic": "health"
+},
+{
+"id": "W372",
+"bn": "কাশি",
+"roman": "Kashi",
+"en": "Cough",
+"topic": "health"
+},
+{
+"id": "W373",
+"bn": "ক্ষত",
+"roman": "Khoto",
+"en": "Wound",
+"topic": "health"
+},
+{
+"id": "W374",
+"bn": "কৃমি",
+"roman": "Krimi",
+"en": "Worm",
+"topic": "health"
+},
+{
+"id": "W375",
+"bn": "মাস্ক",
+"roman": "Mask",
+"en": "Mask",
+"topic": "health"
+},
+{
+"id": "W376",
+"bn": "মাথা ব্যথা",
+"roman": "Matha betha",
+"en": "Headache",
+"topic": "health"
+},
+{
+"id": "W377",
+"bn": "ম্যালেরিয়া",
+"roman": "Malaria",
+"en": "Malaria",
+"topic": "health"
+},
+{
+"id": "W378",
+"bn": "মলম",
+"roman": "Molom",
+"en": "Ointment",
+"topic": "health"
+},
+{
+"id": "W379",
+"bn": "নিরাময়",
+"roman": "Niramoy",
+"en": "Cure",
+"topic": "health"
+},
+{
+"id": "W380",
+"bn": "নার্স",
+"roman": "Nurse",
+"en": "Nurse",
+"topic": "health"
+},
+{
+"id": "W381",
+"bn": "অবশ",
+"roman": "Obos",
+"en": "Numb",
+"topic": "health"
+},
+{
+"id": "W382",
+"bn": "অজ্ঞান",
+"roman": "Oggan",
+"en": "Unconscious",
+"topic": "health"
+},
+{
+"id": "W383",
+"bn": "অনিদ্রা",
+"roman": "Onidra",
+"en": "Insomnia",
+"topic": "health"
+},
+{
+"id": "W384",
+"bn": "অপুষ্টি",
+"roman": "Opusti",
+"en": "Malnutrition",
+"topic": "health"
+},
+{
+"id": "W385",
+"bn": "অরুচি",
+"roman": "Oruchi",
+"en": "Loss of appetite",
+"topic": "health"
+},
+{
+"id": "W386",
+"bn": "অস্বস্তি",
+"roman": "Oshosthi",
+"en": "Discomfort",
+"topic": "health"
+},
+{
+"id": "W387",
+"bn": "অসুস্থ",
+"roman": "Oshustho",
+"en": "Sick",
+"topic": "health"
+},
+{
+"id": "W388",
+"bn": "অস্ত্রোপচার",
+"roman": "Ostropochar",
+"en": "Surgery",
+"topic": "health"
+},
+{
+"id": "W389",
+"bn": "ঔষধ",
+"roman": "Ousod",
+"en": "Medicine",
+"topic": "health"
+},
+{
+"id": "W390",
+"bn": "স্যাভলন",
+"roman": "Savlon",
+"en": "Savlon (antiseptic)",
+"topic": "health"
+},
+{
+"id": "W391",
+"bn": "সুস্থ",
+"roman": "Shustho",
+"en": "Healthy",
+"topic": "health"
+},
+{
+"id": "W392",
+"bn": "সংক্রামক",
+"roman": "Songkromok",
+"en": "Contagious",
+"topic": "health"
+},
+{
+"id": "W393",
+"bn": "সর্দি",
+"roman": "Sordi",
+"en": "Cold",
+"topic": "health"
+},
+{
+"id": "W394",
+"bn": "স্টেথোস্কোপ",
+"roman": "Stethoscope",
+"en": "Stethoscope",
+"topic": "health"
+},
+{
+"id": "W395",
+"bn": "ট্যাবলেট",
+"roman": "Tablet",
+"en": "Tablet",
+"topic": "health"
+},
+{
+"id": "W396",
+"bn": "থার্মোমিটার",
+"roman": "Thermometer",
+"en": "Thermometer",
+"topic": "health"
+},
+{
+"id": "W397",
+"bn": "তুলা",
+"roman": "Tula",
+"en": "Cotton",
+"topic": "health"
+},
+{
+"id": "W398",
+"bn": "উন্মাদ",
+"roman": "Unmad",
+"en": "Insane",
+"topic": "health"
+},
+{
+"id": "W399",
+"bn": "ভাইরাস",
+"roman": "Virus",
+"en": "Virus",
+"topic": "health"
+},
+{
+"id": "W400",
+"bn": "ভিটামিন",
+"roman": "Vitamin",
+"en": "Vitamin",
+"topic": "health"
+},
+{
+"id": "W401",
+"bn": "এক্স-রে",
+"roman": "XRay",
+"en": "X-ray",
+"topic": "health"
+}
+]
