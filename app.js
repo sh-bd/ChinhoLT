@@ -36,7 +36,7 @@ const ui = {
   handL: $('hand-l'), handR: $('hand-r'), word: $('word'), conf: $('conf'), top5: $('top5'), history: $('history'),
   start: $('btn-start'), stop: $('btn-stop'), upload: $('btn-upload'), loadbar: $('loadbar'),
   stats: $('stats'), hint: $('hint'), placeholder: $('placeholder'),
-  wordSub: $('word-sub'), wordId: $('word-id'), stageWrap: $('stage-wrap'),
+  wordSub: $('word-sub'), wordId: $('word-id'), pstate: $('pstate'), stageWrap: $('stage-wrap'),
   practice: $('practice'), tBn: $('t-bn'), tSub: $('t-sub'), tMsg: $('t-msg'), tScore: $('t-score'),
   vtopics: $('vtopics'), vgrid: $('vgrid'), vsearch: $('vsearch'), vcount: $('vcount'),
 };
@@ -310,7 +310,7 @@ function liveGuess(now, aspect) {
   classify(frames, aspect, false, (p) => {
     if (seg.state !== 'rec' || seg.start !== start) return;   // sign already ended, final result wins
     showPrediction(p, false);
-    ui.conf.textContent = `Live guess · ${(Math.max(...p) * 100).toFixed(1)} %`;
+    markLive('Still guessing — keep signing, then lower your hands for the final answer');
   });
 }
 
@@ -318,7 +318,7 @@ async function finalGuess(frames, aspect) {
   while (inflight) await new Promise(requestAnimationFrame);    // let the last live guess finish
   classify(frames, aspect, settings.tta, (p) => {
     showPrediction(p, true);
-    ui.conf.textContent = `Final · ${ui.conf.textContent}`;
+    markFinal();
     if (running) setStatus('Raise your hands to sign', 'ready');
   });
 }
@@ -359,7 +359,7 @@ async function runUpload(file) {
     if (frames.length >= 8 && !inflight) {
       classify(frames.slice(), aspect, false, (p) => {
         showPrediction(p, false);
-        ui.conf.textContent = `Live guess · ${(Math.max(...p) * 100).toFixed(1)} % · ${pct} % of video seen`;
+        markLive(`Still guessing — ${pct} % of the video seen, wait for the final answer`);
       });
     }
   }
@@ -369,7 +369,7 @@ async function runUpload(file) {
   while (inflight) await new Promise(requestAnimationFrame);    // let the last live guess finish
   classify(frames, aspect, true, (p) => {
     showPrediction(p, true);
-    ui.conf.textContent = `Final · ${ui.conf.textContent}`;
+    markFinal();
     setStatus(`Video: ${frames.length} frames tracked`, 'ready');
   });
 }
@@ -517,7 +517,19 @@ function resetState(msg = 'Waiting for a sign') {
   clearPrediction(msg);
 }
 
+function markLive(msg) {
+  ui.pstate.textContent = 'Live · not final'; ui.pstate.className = 'live'; ui.pstate.hidden = false;
+  ui.word.classList.add('provisional'); ui.top5.classList.add('provisional');
+  ui.conf.textContent = msg;
+}
+
+function markFinal() {
+  ui.pstate.textContent = 'Final answer'; ui.pstate.className = 'final'; ui.pstate.hidden = false;
+  ui.word.classList.remove('provisional'); ui.top5.classList.remove('provisional');
+}
+
 function clearPrediction(msg) {
+  ui.pstate.hidden = true; ui.word.classList.remove('provisional'); ui.top5.classList.remove('provisional');
   ui.word.textContent = '—'; ui.word.classList.add('unsure');
   ui.wordSub.textContent = ''; ui.wordId.hidden = true;
   ui.conf.textContent = msg; ui.top5.innerHTML = '';

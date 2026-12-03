@@ -15,15 +15,19 @@ async function fetchWithProgress(url) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   const total = Number(res.headers.get('content-length')) || 0;
-  if (!res.body || !total) return new Uint8Array(await res.arrayBuffer());
-  const reader = res.body.getReader(), out = new Uint8Array(total);
+  if (!res.body) return new Uint8Array(await res.arrayBuffer());
+  // content-length is the compressed size on hosts that gzip, so it only drives the progress bar
+  const reader = res.body.getReader(), chunks = [];
   let got = 0;
   for (;;) {
     const { done, value } = await reader.read();
     if (done) break;
-    out.set(value, got); got += value.length;
-    postMessage({ type: 'progress', loaded: got, total });
+    chunks.push(value); got += value.length;
+    if (total) postMessage({ type: 'progress', loaded: Math.min(got, total), total });
   }
+  const out = new Uint8Array(got);
+  let at = 0;
+  for (const c of chunks) { out.set(c, at); at += c.length; }
   return out;
 }
 

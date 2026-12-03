@@ -39,7 +39,7 @@
     .topnav .brand { font-weight: 700; margin-right: auto; color: var(--fg); text-decoration: none; letter-spacing: -.01em; }
     .topnav a.l { color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 8px; font-size: .92rem; }
     .topnav a.l:hover { color: var(--fg); background: var(--panel); }
-    #theme { width: 36px; height: 36px; border-radius: 9px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; display: grid; place-items: center; margin-left: 6px; }
+    #theme { width: 36px; height: 36px; padding: 0; flex: none; border-radius: 9px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; display: grid; place-items: center; margin-left: 6px; }
     #theme svg { width: 18px; height: 18px; }
     @media (max-width: 760px) { .topnav a.l { display: none; } }
 
@@ -180,6 +180,12 @@
 
     /* Bangla word display */
     .bn { font-family: "Noto Sans Bengali", "Hind Siliguri", "Kalpurush", "SolaimanLipi", var(--font); }
+    #pstate { margin-left: 6px; padding: 2px 8px; border-radius: 999px; font-size: .68rem; letter-spacing: .04em; vertical-align: 1px; }
+    #pstate.live { color: var(--err); border: 1px solid var(--err); animation: blink 1.2s ease-in-out infinite; }
+    #pstate.final { color: var(--accent-ink); background: var(--accent); }
+    @keyframes blink { 50% { opacity: .45; } }
+    #word.provisional { color: var(--err); opacity: .8; font-style: italic; }
+    #top5.provisional { opacity: .55; }
     .result-head { display: flex; justify-content: space-between; align-items: center; }
     #word-id { font-size: .72rem; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; font-variant-numeric: tabular-nums; }
     #word { font-size: 3rem; }
@@ -312,7 +318,7 @@
         <div class="prow"><button id="t-random" class="primary">Random word</button><button id="t-clear">Stop practice</button></div>
       </div>
       <div class="card result">
-        <div class="result-head"><span class="eyebrow">Prediction</span><span id="word-id" hidden></span></div>
+        <div class="result-head"><span class="eyebrow">Prediction <span id="pstate" hidden></span></span><span id="word-id" hidden></span></div>
         <div id="word" class="bn">—</div>
         <div id="word-sub"></div>
         <div id="conf">Waiting for a sign</div>
