@@ -2,6 +2,7 @@ console.log("%cChinhoLT%c  Bangla Sign Language recognition\nModel and website b
 // ChinhoLT web demo: MediaPipe HolisticLandmarker (tasks-vision; same holistic graph as the Python extraction)
 // -> raw 75x4 landmarks per frame -> 16-frame clip -> ChinhoLT (ONNX) in a Web Worker.
 import { FilesetResolver, HolisticLandmarker } from 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.2.3/vision_bundle.mjs';
+import { playSign, stopSign } from './signs.js';
 //
 // Input format reproduced from training (verified against the checkpoints' BatchNorm statistics):
 //   landmarks 0-32  : all 33 MediaPipe pose points, channels x, y, z, visibility
@@ -36,7 +37,7 @@ const ui = {
   handL: $('hand-l'), handR: $('hand-r'), word: $('word'), conf: $('conf'), top5: $('top5'), history: $('history'),
   start: $('btn-start'), stop: $('btn-stop'), upload: $('btn-upload'), loadbar: $('loadbar'),
   stats: $('stats'), hint: $('hint'), placeholder: $('placeholder'),
-  wordSub: $('word-sub'), wordId: $('word-id'), pstate: $('pstate'), stageWrap: $('stage-wrap'),
+  wordSub: $('word-sub'), wordId: $('word-id'), pstate: $('pstate'), tSign: $('t-sign'), tSignView: $('t-sign-view'), tSignFlip: $('t-sign-flip'), tSignWrap: $('t-sign-wrap'), stageWrap: $('stage-wrap'),
   practice: $('practice'), tBn: $('t-bn'), tSub: $('t-sub'), tMsg: $('t-msg'), tScore: $('t-score'),
   vtopics: $('vtopics'), vgrid: $('vgrid'), vsearch: $('vsearch'), vcount: $('vcount'),
 };
@@ -49,6 +50,7 @@ const TOPICS = {
   family: ['Family & relations', 'পরিবার'], food: ['Food', 'খাবার'], people: ['Clothing, care & people', 'পোশাক ও মানুষ'],
   items: ['Everyday items', 'নিত্যব্যবহার্য'], home: ['Home', 'ঘরবাড়ি'], tools: ['Tools & objects', 'সরঞ্জাম'], health: ['Health', 'স্বাস্থ্য'],
 };
+let signMirror = localStorage.getItem('signMirror') !== '0';   // mirror view unless switched off
 let target = null, score = { hit: 0, top5: 0, tries: 0 }, vocabTopic = 'all';
 let tracker = null, trackerDelegate = '', mpFiles = null, lastTs = 0, worker = null, modelReady = false, trackerReady = false;
 let running = false, stream = null;
@@ -415,6 +417,17 @@ function setTarget(i) {
   document.querySelectorAll('.wcard.is-target').forEach((e) => e.classList.remove('is-target'));
   ui.vgrid.children[i]?.classList.add('is-target');
   ui.stageWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  showSign();
+}
+
+// looping stick-figure demo of the target word: signer faces you by default, or mirror view
+function showSign() {
+  if (target === null) return;
+  ui.tSignWrap.hidden = false;
+  const mirror = signMirror !== settings.leftHanded;
+  ui.tSignView.textContent = signMirror ? 'Mirror view — copy it like your reflection.' : 'The signer is facing you — their right hand is on your left.';
+  ui.tSignFlip.textContent = signMirror ? 'Show facing view' : 'Show mirror view';
+  playSign(ui.tSign, target, mirror).catch(() => { ui.tSignWrap.hidden = true; });
 }
 
 function judge(top) {
@@ -546,7 +559,9 @@ function bindUI() {
     if (running) setStatus(r.value === 'auto' ? 'Raise your hands to sign' : 'Continuous recognition', 'ready');
   });
   $('opt-tta').onchange = (e) => { settings.tta = e.target.checked; };
-  $('opt-left').onchange = (e) => { settings.leftHanded = e.target.checked; };
+  $('opt-left').onchange = (e) => { settings.leftHanded = e.target.checked; showSign(); };
+  ui.tSign.onclick = showSign;
+  ui.tSignFlip.onclick = () => { signMirror = !signMirror; localStorage.setItem('signMirror', signMirror ? '1' : '0'); showSign(); };
   $('opt-calib').onchange = (e) => { settings.calib = e.target.value; };
   $('opt-window').oninput = (e) => { settings.window = +e.target.value; $('opt-window-v').textContent = `${(+e.target.value).toFixed(1)} s`; };
   $('btn-clear').onclick = () => { ui.history.innerHTML = ''; };
@@ -557,7 +572,7 @@ function bindUI() {
     setTarget(list[Math.floor(Math.random() * list.length)]);
   };
   $('t-clear').onclick = () => {
-    target = null; ui.practice.classList.remove('active');
+    target = null; ui.practice.classList.remove('active'); stopSign(); ui.tSignWrap.hidden = true;
     document.querySelectorAll('.wcard.is-target').forEach((e) => e.classList.remove('is-target'));
   };
 }

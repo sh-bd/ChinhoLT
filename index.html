@@ -200,6 +200,11 @@
     /* practice */
     :root { --good: #34d399; --near: #fbbf24; }
     .practice { padding: 14px 18px; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 12%, var(--panel)), var(--panel)); }
+    #t-sign-wrap { margin: 10px 0 6px; }
+    #t-sign { display: block; width: 100%; max-width: 260px; aspect-ratio: 1; margin: 0 auto; border-radius: 12px; background: color-mix(in srgb, var(--fg) 6%, transparent); border: 1px solid var(--line); cursor: pointer; }
+    #t-sign-wrap small { display: block; text-align: center; color: var(--muted); font-size: .74rem; margin-top: 5px; }
+    #t-sign-flip { all: unset; cursor: pointer; color: var(--accent); text-decoration: underline; }
+    #t-sign-wrap .hl { color: var(--warn); font-weight: 600; } #t-sign-wrap .hr { color: var(--accent); font-weight: 600; }
     .practice .idle { color: var(--muted); font-size: .88rem; margin-top: 6px; }
     .practice .tgt { display: none; margin-top: 4px; }
     .practice.active .tgt { display: block; }
@@ -314,7 +319,7 @@
       <div class="card practice" id="practice">
         <div class="eyebrow">Practice</div>
         <div class="idle">Pick any word from the vocabulary below, or let the page choose one — then sign it and see if the model agrees.</div>
-        <div class="tgt"><div id="t-bn" class="bn"></div><div id="t-sub"></div><div id="t-msg"></div><div id="t-score"></div></div>
+        <div class="tgt"><div id="t-bn" class="bn"></div><div id="t-sub"></div><div id="t-sign-wrap" hidden><canvas id="t-sign" title="Tap to replay"></canvas><small>How to sign it · <span class="hl">signer's left hand</span> · <span class="hr">signer's right hand</span><br><span id="t-sign-view"></span> <button id="t-sign-flip" type="button"></button></small></div><div id="t-msg"></div><div id="t-score"></div></div>
         <div class="prow"><button id="t-random" class="primary">Random word</button><button id="t-clear">Stop practice</button></div>
       </div>
       <div class="card result">
