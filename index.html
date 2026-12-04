@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ChinhoLT by Md. Shamimul Haque — Bangla Sign Language recognition in your browser</title>
+  <title>ChinhoLT by Md. Shamimul Haque: Bangla Sign Language recognition in your browser</title>
   <meta name="author" content="Md. Shamimul Haque, Umme Anika Ali, Sheikh Noor Abdullah, Md. Appel Mahmud Pranto, A.B.M. Kabir Hossain and Mohammad Ali Moni">
   <meta name="creator" content="Md. Shamimul Haque">
   <meta name="citation_title" content="Bridging the Communication Gap: Recognition of Bengali Sign Language">
@@ -13,7 +13,7 @@
   <meta name="citation_author" content="Md. Appel Mahmud Pranto">
   <meta name="citation_author" content="A.B.M. Kabir Hossain">
   <meta name="citation_author" content="Mohammad Ali Moni">
-  <meta property="og:title" content="ChinhoLT — Bridging the Communication Gap: Recognition of Bengali Sign Language">
+  <meta property="og:title" content="ChinhoLT: Bridging the Communication Gap: Recognition of Bengali Sign Language">
   <meta property="og:description" content="401 Bangla Sign Language words recognised live in your browser. Model and website built from scratch by Md. Shamimul Haque, with Umme Anika Ali, Sheikh Noor Abdullah, Md. Appel Mahmud Pranto, A.B.M. Kabir Hossain and Mohammad Ali Moni.">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
@@ -21,7 +21,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%A4%9F%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <meta name="description" content="ChinhoLT — Bridging the Communication Gap: Recognition of Bengali Sign Language. By Md. Shamimul Haque, Umme Anika Ali, Sheikh Noor Abdullah, Md. Appel Mahmud Pranto, A.B.M. Kabir Hossain and Mohammad Ali Moni. Real-time recognition of 401 Bangla Sign Language words. Runs entirely in your browser; video never leaves your device.">
+  <meta name="description" content="ChinhoLT: Bridging the Communication Gap: Recognition of Bengali Sign Language. By Md. Shamimul Haque, Umme Anika Ali, Sheikh Noor Abdullah, Md. Appel Mahmud Pranto, A.B.M. Kabir Hossain and Mohammad Ali Moni. Real-time recognition of 401 Bangla Sign Language words. Runs entirely in your browser; video never leaves your device.">
   <script>document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');</script>
   <style>
     :root {
@@ -47,7 +47,10 @@
     .hero { text-align: center; max-width: 900px; margin: 0 auto; padding: 48px 20px 8px; }
     .hero .kicker { color: var(--accent); font-weight: 700; letter-spacing: .02em; }
     .hero h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.1; letter-spacing: -.025em; margin: 10px 0 10px; font-weight: 800; }
-    .hero .sub { font-size: clamp(1.05rem, 2.1vw, 1.4rem); color: var(--muted); font-weight: 600; margin: 0; }
+    .hero h1.brandname { font-size: clamp(3.2rem, 9vw, 5.6rem); line-height: 1; letter-spacing: -.04em; margin: 0; font-weight: 800;
+      background: linear-gradient(120deg, var(--fg) 30%, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero .tagline { font-size: clamp(1.1rem, 2.4vw, 1.45rem); font-weight: 650; margin: 12px 0 4px; letter-spacing: -.01em; }
+    .hero .sub { font-size: 1rem; color: var(--muted); font-weight: 500; margin: 0; }
     .hero .sub .bn { color: var(--fg); }
     .hero .author { margin: 22px 0 4px; font-size: 1.15rem; }
     .hero .author a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; text-decoration-thickness: 2px; font-weight: 600; }
@@ -148,6 +151,8 @@
     select, input[type=range] { font: inherit; font-size: .85rem; }
     #stats { margin-top: 12px; color: var(--muted); font-size: .75rem; font-variant-numeric: tabular-nums; }
 
+    .about.about2 { grid-template-columns: repeat(2, 1fr); margin-top: 14px; }
+    @media (max-width: 900px) { .about.about2 { grid-template-columns: 1fr; } }
     .about-title { max-width: 1180px; margin: 32px auto 0; padding: 0 20px; font-size: 1.17em; scroll-margin-top: 72px; }
     .about { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     @media (max-width: 900px) { .about { grid-template-columns: 1fr; } }
@@ -165,6 +170,30 @@
     .team div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: .85rem; color: var(--muted); }
     .team div.lead { border-color: var(--accent); }
     .team b { display: block; color: var(--fg); font-size: .98rem; margin-bottom: 2px; }
+    .how { max-width: 1180px; margin: 36px auto 0; padding: 0 20px; }
+    .sec-title { font-size: 1.5rem; margin: 0; letter-spacing: -.01em; }
+    .sec-lede { color: var(--muted); max-width: 78ch; margin: 6px 0 0; line-height: 1.6; }
+    .sec-lede b { color: var(--fg); }
+    .pipe { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; counter-reset: s; }
+    .pipe li { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 14px 12px; }
+    .pipe li:not(:last-child)::after { content: "→"; position: absolute; right: -11px; top: 22px; color: var(--accent); font-weight: 700; z-index: 1; }
+    .pipe .n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: .78rem; font-weight: 700; margin-right: 8px; }
+    .pipe li > b { font-size: 1rem; }
+    .pipe p { margin: 8px 0 0; font-size: .82rem; color: var(--muted); line-height: 1.5; }
+    .pipe p b { color: var(--fg); }
+    @media (max-width: 1000px) { .pipe { grid-template-columns: repeat(3, 1fr); } .pipe li:nth-child(3)::after { display: none; } }
+    @media (max-width: 600px) { .pipe { grid-template-columns: 1fr; } .pipe li::after { display: none; } }
+    .train { margin-top: 16px; padding: 18px 20px; border: 1px solid var(--accent); border-radius: var(--r); background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, var(--panel)), var(--panel) 65%); }
+    .train h4 { margin: 0 0 12px; font-size: 1.05rem; }
+    .tgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 20px; }
+    @media (max-width: 900px) { .tgrid { grid-template-columns: 1fr; } }
+    .tgrid div { font-size: .84rem; color: var(--muted); line-height: 1.5; }
+    .tgrid b { display: block; color: var(--fg); font-size: .92rem; margin-bottom: 2px; }
+    .specs { margin-top: 14px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    @media (max-width: 760px) { .specs { grid-template-columns: repeat(2, 1fr); } }
+    .specs div { text-align: center; padding: 12px; border: 1px dashed var(--line); border-radius: var(--r); }
+    .specs b { display: block; font-size: 1.3rem; }
+    .specs span { color: var(--muted); font-size: .8rem; }
     .creator h2 { margin: 2px 0 6px; font-size: 1.5rem; letter-spacing: -.01em; }
     .creator p { margin: 0; color: var(--muted); max-width: 75ch; }
     .creator ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -203,6 +232,9 @@
     #t-sign-wrap { margin: 10px 0 6px; }
     #t-sign { display: block; width: 100%; max-width: 260px; aspect-ratio: 1; margin: 0 auto; border-radius: 12px; background: color-mix(in srgb, var(--fg) 6%, transparent); border: 1px solid var(--line); cursor: pointer; }
     #t-sign-wrap small { display: block; text-align: center; color: var(--muted); font-size: .74rem; margin-top: 5px; }
+    .either { margin: 10px 0 2px; padding: 8px 12px; border-radius: 10px; font-size: .84rem; line-height: 1.4; text-align: center;
+      border: 1.5px solid var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--panel)); }
+    .either b { color: var(--accent); }
     #t-sign-flip { all: unset; cursor: pointer; color: var(--accent); text-decoration: underline; }
     #t-sign-wrap .hl { color: var(--warn); font-weight: 600; } #t-sign-wrap .hr { color: var(--accent); font-weight: 600; }
     .practice .idle { color: var(--muted); font-size: .88rem; margin-top: 6px; }
@@ -254,27 +286,29 @@
     <a class="brand" href="#top">ChinhoLT</a>
     <a class="l" href="#demo">Live demo</a>
     <a class="l" href="#vocab">401 words</a>
-    <a class="l" href="#creator">Team</a>
-    <a class="l" href="#about">Model</a>
+    <a class="l" href="#how">How it works</a>
     <button id="theme" aria-label="Toggle light / dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   </div></nav>
 
   <header class="hero" id="top">
-    <div class="kicker">ChinhoLT</div>
+    <!-- paper title and authors, hidden for the project showcase
     <h1>Bridging the Communication Gap:<br>Recognition of Bengali Sign Language</h1>
     <p class="sub"><span class="bn">চিহ্ন</span> · 401 words, recognised live in your browser</p>
     <div class="authors"><span class="a "><span>Md. Shamimul Haque</span><sup>1</sup><a class="orcid" href="https://orcid.org/0009-0002-1047-5766" target="_blank" rel="noopener" title="ORCID 0009-0002-1047-5766">iD</a></span>, <span class="a"><span>Umme Anika Ali</span><sup>1</sup></span>, <span class="a"><span>Sheikh Noor Abdullah</span><sup>1</sup></span>, <span class="a"><span>Md. Appel Mahmud Pranto</span><sup>2,*</sup><a class="orcid" href="https://orcid.org/0000-0003-4208-8023" target="_blank" rel="noopener" title="ORCID 0000-0003-4208-8023">iD</a></span>, <span class="a"><span>A.B.M. Kabir Hossain</span><sup>1</sup></span>, <span class="a"><span>Mohammad Ali Moni</span><sup>3,4,*</sup><a class="orcid" href="https://orcid.org/0000-0003-0756-1006" target="_blank" rel="noopener" title="ORCID 0000-0003-0756-1006">iD</a></span></div>
     <div class="affs"><span><sup>1</sup>Dept. of ICE, Bangladesh Army University of Engineering and Technology</span><span><sup>2</sup>Dept. of ICT, Bangladesh University of Professionals</span><span><sup>3</sup>AI and Cyber Futures Institute, Charles Sturt University</span><span><sup>4</sup>School of Health and Rehabilitation Sciences, The University of Queensland</span></div>
     <div class="corr">*Corresponding authors</div>
-    <div class="role">[ChinhoLT model built from scratch by <a href="#creator">Md. Shamimul Haque</a>]</div>
-    <div class="ribbon">🤟 Try it now — <b>no install, no upload</b></div>
+    -->
+    <h1 class="brandname">ChinhoLT</h1>
+    <p class="tagline">Real-time Bangla Sign Language Recognition</p>
+    <p class="sub">401 words, recognised live in your browser</p>
+    <!-- <div class="role">[ChinhoLT model built from scratch by <a href="#creator">Md. Shamimul Haque</a>]</div> -->
+    <div class="ribbon">🤟 Try it now: <b>no install, no upload</b></div>
     <div class="btns">
       <a href="#demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>Live demo</a>
       <a href="#vocab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/></svg>401 words</a>
-      <a href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M1 12h4M19 12h4M4.2 19.8 7 17M17 7l2.8-2.8"/></svg>The model</a>
-      <a class="ghost" href="#creator"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Team</a>
+      <a class="ghost" href="#how"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7.5 7.5l3.5 9M16.5 7.5l-3.5 9"/></svg>How it works</a>
     </div>
-    <p class="tldr">Sign a word in front of your camera and the model names it. Pose and hand landmarks are tracked with MediaPipe, and the <b>ChinhoLT</b> model classifies them — <b>all inside this browser tab, so your video never leaves your device.</b></p>
+    <p class="tldr">Sign a word in front of your camera and the model names it. Pose and hand landmarks are tracked with MediaPipe, and the <b>ChinhoLT</b> model classifies them, <b>all inside this browser tab, so your video never leaves your device.</b></p>
   </header>
 
   <div class="stats">
@@ -310,7 +344,7 @@
         </div>
       </div>
       <p id="hint" data-mode="auto">
-        <span data-for="auto">Keep your head, shoulders and hands in view. Start with hands lowered, sign <b>one word</b>, then lower your hands — the word appears when your hands leave the frame.</span>
+        <span data-for="auto">Keep your head, shoulders and hands in view. Start with hands lowered, sign <b>one word</b>, then lower your hands. The word appears when your hands leave the frame.</span>
         <span data-for="continuous">Continuous mode classifies the last couple of seconds every quarter-second. It is jumpier than one-sign mode, because the model was trained on whole, separate signs.</span>
       </p>
     </section>
@@ -318,13 +352,13 @@
     <aside>
       <div class="card practice" id="practice">
         <div class="eyebrow">Practice</div>
-        <div class="idle">Pick any word from the vocabulary below, or let the page choose one — then sign it and see if the model agrees.</div>
-        <div class="tgt"><div id="t-bn" class="bn"></div><div id="t-sub"></div><div id="t-sign-wrap" hidden><canvas id="t-sign" title="Tap to replay"></canvas><small>How to sign it · <span class="hl">signer's left hand</span> · <span class="hr">signer's right hand</span><br><span id="t-sign-view"></span> <button id="t-sign-flip" type="button"></button></small></div><div id="t-msg"></div><div id="t-score"></div></div>
+        <div class="idle">Pick any word from the vocabulary below, or let the page choose one, then sign it and see if the model agrees.</div>
+        <div class="tgt"><div id="t-bn" class="bn"></div><div id="t-sub"></div><div id="t-sign-wrap" hidden><canvas id="t-sign" title="Tap to replay"></canvas><small>How to sign it · <span class="hl">signer's left hand</span> · <span class="hr">signer's right hand</span><br><span id="t-sign-view"></span> <button id="t-sign-flip" type="button"></button></small><div class="either">🤚 <b>Either hand works.</b> Sign with your left or right hand, the model recognises both.</div></div><div id="t-msg"></div><div id="t-score"></div></div>
         <div class="prow"><button id="t-random" class="primary">Random word</button><button id="t-clear">Stop practice</button></div>
       </div>
       <div class="card result">
         <div class="result-head"><span class="eyebrow">Prediction <span id="pstate" hidden></span></span><span id="word-id" hidden></span></div>
-        <div id="word" class="bn">—</div>
+        <div id="word" class="bn">-</div>
         <div id="word-sub"></div>
         <div id="conf">Waiting for a sign</div>
         <ol id="top5"></ol>
@@ -341,7 +375,7 @@
           <select id="opt-calib"><option value="auto">Auto</option><option value="4:3">Train video 4:3</option><option value="16:9">Train video 16:9</option><option value="off">Off</option></select></div>
         <div class="opt"><label for="opt-window">Continuous window<small>How much recent motion is one sign</small></label>
           <span><input id="opt-window" type="range" min="1" max="3.5" step="0.1" value="2"> <span id="opt-window-v">2.0 s</span></span></div>
-        <div id="stats">—</div>
+        <div id="stats">-</div>
       </details>
     </aside>
   </main>
@@ -359,31 +393,71 @@
     <div class="vgrid" id="vgrid"></div>
   </section>
 
+  <!-- research team section, hidden for the project showcase
   <section class="creator" id="creator" aria-label="Creator and research team">
-    <!-- lead author card, hidden for now
+    <! -- lead author card, hidden for now
     <div class="card">
       <div class="av">SH</div>
       <div>
         <div class="eyebrow">Lead author · built the model &amp; website</div>
         <h2>Md. Shamimul Haque</h2>
-        <p>The ChinhoLT model was designed, trained and built from scratch by <b class="author-name">Md. Shamimul Haque</b> — from the landmark features and the attention / temporal-CNN / Transformer architecture to the signer-adversarial training on BdSLW401. This website, which runs the model live in your browser, was also built by Md. Shamimul Haque.</p>
+        <p>The ChinhoLT model was designed, trained and built from scratch by <b class="author-name">Md. Shamimul Haque</b>, from the landmark features and the attention / temporal-CNN / Transformer architecture to the signer-adversarial training on BdSLW401. This website, which runs the model live in your browser, was also built by Md. Shamimul Haque.</p>
         <ul><li>Model architecture</li><li>Training &amp; evaluation</li><li>In-browser deployment</li><li>Website</li></ul>
       </div>
     </div>
-    -->
+    -- >
     <h3 style="margin:0">Research team</h3>
     <p style="margin:4px 0 0;color:var(--muted)"><i>Bridging the Communication Gap: Recognition of Bengali Sign Language</i></p>
     <div class="team"><div class="lead"><b>Md. Shamimul Haque<sup>1</sup><a class="orcid" href="https://orcid.org/0009-0002-1047-5766" target="_blank" rel="noopener" title="ORCID 0009-0002-1047-5766">iD</a></b>Dept. of ICE, Bangladesh Army University of Engineering and Technology</div><div class=""><b>Umme Anika Ali<sup>1</sup></b>Dept. of ICE, Bangladesh Army University of Engineering and Technology</div><div class=""><b>Sheikh Noor Abdullah<sup>1</sup></b>Dept. of ICE, Bangladesh Army University of Engineering and Technology</div><div class=""><b>Md. Appel Mahmud Pranto<sup>2,*</sup><a class="orcid" href="https://orcid.org/0000-0003-4208-8023" target="_blank" rel="noopener" title="ORCID 0000-0003-4208-8023">iD</a></b>Dept. of ICT, Bangladesh University of Professionals · Corresponding authors.</div><div class=""><b>A.B.M. Kabir Hossain<sup>1</sup></b>Dept. of ICE, Bangladesh Army University of Engineering and Technology</div><div class=""><b>Mohammad Ali Moni<sup>3,4,*</sup><a class="orcid" href="https://orcid.org/0000-0003-0756-1006" target="_blank" rel="noopener" title="ORCID 0000-0003-0756-1006">iD</a></b>AI and Cyber Futures Institute, Charles Sturt University · School of Health and Rehabilitation Sciences, The University of Queensland · Corresponding authors.</div></div>
     <p style="margin:10px 0 0;color:var(--muted);font-size:.8rem;max-width:none">
-      <!-- <sup>1</sup>Department of Information and Communication Engineering, Bangladesh Army University of Engineering and Technology, Qadirabad Cantonment, Natore, Bangladesh. <sup>2</sup>Department of Information and Communication Technology, Bangladesh University of Professionals, Mirpur Cantonment, Dhaka, Bangladesh. <sup>3</sup>Artificial Intelligence and Cyber Futures Institute, Charles Sturt University, Bathurst, NSW, Australia. <sup>4</sup>School of Health and Rehabilitation Sciences, The University of Queensland, Brisbane, QLD, Australia. *Corresponding authors.</p>  -->
+      <! -- <sup>1</sup>Department of Information and Communication Engineering, Bangladesh Army University of Engineering and Technology, Qadirabad Cantonment, Natore, Bangladesh. <sup>2</sup>Department of Information and Communication Technology, Bangladesh University of Professionals, Mirpur Cantonment, Dhaka, Bangladesh. <sup>3</sup>Artificial Intelligence and Cyber Futures Institute, Charles Sturt University, Bathurst, NSW, Australia. <sup>4</sup>School of Health and Rehabilitation Sciences, The University of Queensland, Brisbane, QLD, Australia. *Corresponding authors.</p>  -- >
+  </section>
+  -->
+
+  <section class="how" id="how" aria-label="How the model works">
+    <h3 class="sec-title">How ChinhoLT works</h3>
+    <p class="sec-lede">ChinhoLT never looks at raw pixels. It reads the <b>skeleton</b> of a signer (body, arms and every finger joint) and learns how that skeleton moves over time. That keeps it small, fast, private and far less sensitive to background, lighting, clothing or skin tone.</p>
+    <ol class="pipe">
+      <li><span class="n">1</span><b>Track</b><p>MediaPipe Holistic finds 33 body points and 21 points on each hand in every frame. The sign is resampled to <b>16 frames</b>.</p></li>
+      <li><span class="n">2</span><b>Normalise</b><p>Everything is centred on the shoulders and measured in shoulder widths, so distance to the camera and body size drop out.</p></li>
+      <li><span class="n">3</span><b>Describe</b><p><b>57 landmarks</b> (15 face &amp; body, 42 hand) each get 16 features: position, motion, hand shape in the palm’s own axes and finger bend, plus 80 whole-frame relations like fingertip-to-face distances.</p></li>
+      <li><span class="n">4</span><b>Look in space</b><p>Attention lets every landmark look at every other within a frame, building one picture of the pose: which fingers touch, where the hand is against the body.</p></li>
+      <li><span class="n">5</span><b>Look in time</b><p>A multi-scale temporal CNN catches short movements, then a <b>Transformer</b> ties the whole sign together from start to end.</p></li>
+      <li><span class="n">6</span><b>Decide</b><p>A classifier scores all <b>401 words</b>. The page shows the best five and how confident it is.</p></li>
+    </ol>
+
+    <div class="train">
+      <h4>Trained to work on people it has never seen</h4>
+      <div class="tgrid">
+        <div><b>Signer-adversarial head</b>A second head tries to guess <i>who</i> is signing; the model is penalised when it can, so it learns the sign, not the signer.</div>
+        <div><b>Cross-signer contrastive loss</b>The same word from different people is pulled together, different words pushed apart.</div>
+        <div><b>Mirror augmentation</b>Clips are flipped left↔right during training, so a sign works with either hand.</div>
+        <div><b>Heavy augmentation</b>Random rotation, scale, shear, arm length, hand drop-outs and frame holds mimic real cameras and real people.</div>
+        <div><b>Distillation</b>Three independently trained models teach one student, which keeps their accuracy in a single 3 MB model.</div>
+        <div><b>Honest evaluation</b>Two signers (S04, S08) were held out completely; the 87.5 % top-1 is measured only on them.</div>
+      </div>
+    </div>
+
+    <div class="specs">
+      <div><b>2.75 M</b><span>parameters</span></div>
+      <div><b>3 MB</b><span>int8 model in your browser</span></div>
+      <div><b>16 × 57</b><span>frames × landmarks per sign</span></div>
+      <div><b>18</b><span>signers in BdSLW401</span></div>
+    </div>
+    <div class="about about2">
+    <div class="card"><h3>How well it does</h3>On signers it never saw in training (S04, S08 of BdSLW401): <b>87.5 % top-1</b> and <b>97.6 % top-5</b> over 401 words. The model on this page uses the same recipe, retrained on all 18 signers. A live webcam differs from the recorded dataset, so expect lower accuracy here.</div>
+    <div class="card"><h3>Privacy</h3>MediaPipe HolisticLandmarker finds your pose and hands, and ONNX Runtime runs the model, both inside this browser tab. <b>No video, image or landmark ever leaves your device.</b></div>
+    </div>
   </section>
 
+  <!-- old About the model section, merged into How ChinhoLT works
   <h3 class="about-title" id="about">About the model</h3>
   <section class="about" style="max-width:1180px;margin:12px auto 0;padding:0 20px">
     <div class="card"><h3>The model</h3><b>ChinhoLT</b>, built from scratch: per-frame attention over 57 body &amp; hand landmarks, a multi-scale temporal CNN and a Transformer, trained with mirror augmentation, a signer-adversarial head and a cross-signer contrastive loss. This page runs <b>one distilled model</b> (2.75 M parameters, 3 MB) that learned from a 3-model ensemble.</div>
     <div class="card"><h3>How well it does</h3>On signers it never saw in training (S04, S08 of BdSLW401): <b>87.5 % top-1</b> and <b>97.6 % top-5</b> over 401 words. The model on this page uses the same recipe, retrained on all 18 signers. A live webcam differs from the recorded dataset, so expect lower accuracy here.</div>
-    <div class="card"><h3>Privacy</h3>MediaPipe HolisticLandmarker finds your pose and hands, and ONNX Runtime runs the model — both inside this browser tab. <b>No video, image or landmark ever leaves your device.</b></div>
+    <div class="card"><h3>Privacy</h3>MediaPipe HolisticLandmarker finds your pose and hands, and ONNX Runtime runs the model, both inside this browser tab. <b>No video, image or landmark ever leaves your device.</b></div>
   </section>
+  -->
 
   <footer>
     <p>© 2026 · Built with <span class="heart" aria-label="love">♥</span> by <span class="author-name">Md. Shamimul Haque</span> in Rajshahi, Bangladesh</p>

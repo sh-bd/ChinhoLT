@@ -109,7 +109,7 @@ async function track(source) {
   } catch (e) {
     // a failed graph stays broken, so rebuild it and skip this frame
     console.warn('tracker error, rebuilding:', e);
-    if (trackerDelegate === 'GPU') setStatus('Graphics tracker failed — switching to CPU…', 'loading');
+    if (trackerDelegate === 'GPU') setStatus('Graphics tracker failed, switching to CPU…', 'loading');
     await createTracker(trackerDelegate === 'GPU' ? 'CPU' : trackerDelegate);
     return EMPTY;
   }
@@ -292,7 +292,7 @@ function autoSegment(fr, now, aspect) {
     const frames = buffer.filter((b) => b.t >= seg.start && b.t <= end);
     ui.rec.hidden = true;
     seg = { state: tooLong && !ended ? 'wait' : 'idle', handRun: 0, start: 0, lastHand: 0 };
-    if (end - (frames[0]?.t ?? end) < SEG.MIN_DUR || frames.length < 6) { clearPrediction('Too short — sign again'); return; }
+    if (end - (frames[0]?.t ?? end) < SEG.MIN_DUR || frames.length < 6) { clearPrediction('Too short, sign again'); return; }
     setStatus('Recognising…', 'loading'); ui.conf.textContent = 'Recognising…';
     finalGuess(frames, aspect);
     return;
@@ -312,7 +312,7 @@ function liveGuess(now, aspect) {
   classify(frames, aspect, false, (p) => {
     if (seg.state !== 'rec' || seg.start !== start) return;   // sign already ended, final result wins
     showPrediction(p, false);
-    markLive('Still guessing — keep signing, then lower your hands for the final answer');
+    markLive('Still guessing: keep signing, then lower your hands for the final answer');
   });
 }
 
@@ -361,7 +361,7 @@ async function runUpload(file) {
     if (frames.length >= 8 && !inflight) {
       classify(frames.slice(), aspect, false, (p) => {
         showPrediction(p, false);
-        markLive(`Still guessing — ${pct} % of the video seen, wait for the final answer`);
+        markLive(`Still guessing: ${pct} % of the video seen, wait for the final answer`);
       });
     }
   }
@@ -384,7 +384,7 @@ function showPrediction(p, commit) {
   ui.wordSub.textContent = gloss(w);
   ui.wordId.textContent = w.id; ui.wordId.hidden = false;
   ui.word.classList.toggle('unsure', !sure);
-  ui.conf.textContent = sure ? `${(c * 100).toFixed(1)} % confident` : `Not sure (${(c * 100).toFixed(1)} %) — try again`;
+  ui.conf.textContent = sure ? `${(c * 100).toFixed(1)} % confident` : `Not sure (${(c * 100).toFixed(1)} %), try again`;
   ui.top5.innerHTML = '';
   for (const i of top) {
     const li = document.createElement('li');
@@ -413,7 +413,7 @@ function setTarget(i) {
   target = i;
   const w = labels[i];
   ui.tBn.textContent = w.bn; ui.tSub.textContent = `${gloss(w)} · ${w.id}`;
-  ui.practice.classList.add('active'); ui.tMsg.textContent = 'Sign it now — lower your hands when done.'; ui.tMsg.className = '';
+  ui.practice.classList.add('active'); ui.tMsg.textContent = 'Sign it now, then lower your hands when done.'; ui.tMsg.className = '';
   document.querySelectorAll('.wcard.is-target').forEach((e) => e.classList.remove('is-target'));
   ui.vgrid.children[i]?.classList.add('is-target');
   ui.stageWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -425,7 +425,7 @@ function showSign() {
   if (target === null) return;
   ui.tSignWrap.hidden = false;
   const mirror = signMirror !== settings.leftHanded;
-  ui.tSignView.textContent = signMirror ? 'Mirror view — copy it like your reflection.' : 'The signer is facing you — their right hand is on your left.';
+  ui.tSignView.textContent = signMirror ? 'Mirror view: copy it like your reflection.' : 'The signer is facing you: their right hand is on your left.';
   ui.tSignFlip.textContent = signMirror ? 'Show facing view' : 'Show mirror view';
   playSign(ui.tSign, target, mirror).catch(() => { ui.tSignWrap.hidden = true; });
 }
@@ -433,9 +433,9 @@ function showSign() {
 function judge(top) {
   score.tries++;
   const rank = top.indexOf(target);
-  if (rank === 0) { score.hit++; ui.tMsg.textContent = 'সঠিক! Correct — the model recognised it.'; ui.tMsg.className = 'ok'; }
-  else if (rank > 0) { score.top5++; ui.tMsg.textContent = `Close — it was #${rank + 1} in the top 5.`; ui.tMsg.className = 'near'; }
-  else { ui.tMsg.textContent = `Not this time — it saw “${labels[top[0]].bn}”. Try again.`; ui.tMsg.className = 'miss'; }
+  if (rank === 0) { score.hit++; ui.tMsg.textContent = 'সঠিক! Correct, the model recognised it.'; ui.tMsg.className = 'ok'; }
+  else if (rank > 0) { score.top5++; ui.tMsg.textContent = `Close: it was #${rank + 1} in the top 5.`; ui.tMsg.className = 'near'; }
+  else { ui.tMsg.textContent = `Not this time, it saw “${labels[top[0]].bn}”. Try again.`; ui.tMsg.className = 'miss'; }
   ui.tScore.textContent = `${score.hit} correct · ${score.top5} close · ${score.tries} tries`;
   ui.practice.classList.remove('pop'); void ui.practice.offsetWidth; ui.practice.classList.add('pop');
 }
@@ -508,7 +508,7 @@ function draw(res, img) {
 function setHands(l, r) { ui.handL.classList.toggle('on', l); ui.handR.classList.toggle('on', r); }
 function setStatus(text, cls) { ui.status.textContent = text; ui.status.className = `badge ${cls || ''}`; }
 function renderStats(aspect) {
-  ui.stats.textContent = `tracker ${trackerDelegate} ${fps.toFixed(0)} fps · model ${modelMs ? modelMs.toFixed(0) + ' ms' : '—'} · x-scale ${xScale(aspect).toFixed(2)}`;
+  ui.stats.textContent = `tracker ${trackerDelegate} ${fps.toFixed(0)} fps · model ${modelMs ? modelMs.toFixed(0) + ' ms' : '-'} · x-scale ${xScale(aspect).toFixed(2)}`;
 }
 function showClear() { ui.stop.textContent = 'Clear'; ui.stop.disabled = false; }
 
@@ -543,7 +543,7 @@ function markFinal() {
 
 function clearPrediction(msg) {
   ui.pstate.hidden = true; ui.word.classList.remove('provisional'); ui.top5.classList.remove('provisional');
-  ui.word.textContent = '—'; ui.word.classList.add('unsure');
+  ui.word.textContent = '-'; ui.word.classList.add('unsure');
   ui.wordSub.textContent = ''; ui.wordId.hidden = true;
   ui.conf.textContent = msg; ui.top5.innerHTML = '';
 }
